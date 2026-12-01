@@ -1,0 +1,10 @@
+{
+    "layout": "anchors_by_attributes",
+    "box_format": "center_size",
+    "objectness": true,
+    "coordinates": "input_pixels",
+    "labels": ["log"],
+    "input": "letterbox_114",
+    "input_range": "rgb_0_1",
+    "note": "the input convention of the log detector release"
+}

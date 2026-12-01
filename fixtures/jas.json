@@ -1,0 +1,135 @@
+{
+    "rule": "jas",
+    "unit": "m3",
+    "format": "See README, 'Contributing a rule'. label is 'ported' (taken from the existing Timbereye tests) or 'derived' (computed by hand from the formula in rules.jas.formula; arithmetic shown).",
+    "vectors": [
+        {
+            "id": "jas-ported-1",
+            "label": "ported",
+            "source": "Timbereye reference case",
+            "input": { "short_diameter_cm": 26, "long_diameter_cm": 28, "length_m": 5.8 },
+            "expected": 0.392,
+            "expected_class_cm": 26
+        },
+        {
+            "id": "jas-ported-2",
+            "label": "ported",
+            "source": "Timbereye reference case",
+            "input": { "short_diameter_cm": 26.9, "long_diameter_cm": 34.4, "length_m": 5.8 },
+            "expected_class_cm": 28
+        },
+        {
+            "id": "jas-ported-3",
+            "label": "ported",
+            "source": "Timbereye reference case",
+            "raw_input": {
+                "short_diameter_cm": 23.95674579714845,
+                "long_diameter_cm": 27.23426208797409,
+                "length_m": 5
+            },
+            "normalized_input": { "short_diameter_cm": 24, "long_diameter_cm": 27.2, "length_m": 5 },
+            "expected": 0.288,
+            "expected_class_cm": 24,
+            "arithmetic": "class: floor(24.0)=24, even; diff 27.2-24=3.2; floor(3.2/6)=0; class 24. L=5<6: 24^2*5/10000 = 2880/10000 = 0.288"
+        },
+        {
+            "id": "jas-derived-1",
+            "label": "derived",
+            "note": "class boundary: 14.0 cm enters the 14-cm class",
+            "input": { "short_diameter_cm": 14, "long_diameter_cm": 14, "length_m": 4 },
+            "expected": 0.078,
+            "expected_class_cm": 14,
+            "arithmetic": "14^2*4/10000 = 784/10000 = 0.0784 -> 0.078"
+        },
+        {
+            "id": "jas-derived-2",
+            "label": "derived",
+            "note": "13.9 cm stays below 14, so no odd-rounding and no long-diameter step",
+            "input": { "short_diameter_cm": 13.9, "long_diameter_cm": 13.9, "length_m": 4 },
+            "expected": 0.068,
+            "expected_class_cm": 13,
+            "arithmetic": "floor(13.9)=13; 13^2*4/10000 = 676/10000 = 0.0676 -> 0.068"
+        },
+        {
+            "id": "jas-derived-3",
+            "label": "derived",
+            "note": "odd floored diameter from 14 cm rounds down to even",
+            "input": { "short_diameter_cm": 15.9, "long_diameter_cm": 15.9, "length_m": 4 },
+            "expected": 0.078,
+            "expected_class_cm": 14,
+            "arithmetic": "floor(15.9)=15, odd -> 14; diff 15.9-14=1.9; floor(1.9/6)=0; 14^2*4/10000 = 0.0784 -> 0.078"
+        },
+        {
+            "id": "jas-derived-4",
+            "label": "derived",
+            "note": "long diameter 6 cm above the class adds 2 cm; length just under 6 m uses the short-log formula",
+            "input": { "short_diameter_cm": 20, "long_diameter_cm": 26, "length_m": 5.99 },
+            "expected": 0.29,
+            "expected_class_cm": 22,
+            "arithmetic": "diff 26-20=6; floor(6/6)=1; class 20+2=22. 22^2*5.99/10000 = 484*5.99/10000 = 2899.16/10000 = 0.289916 -> 0.290"
+        },
+        {
+            "id": "jas-derived-5",
+            "label": "derived",
+            "note": "length exactly 6 m switches to the long-log formula",
+            "input": { "short_diameter_cm": 20, "long_diameter_cm": 20, "length_m": 6 },
+            "expected": 0.265,
+            "expected_class_cm": 20,
+            "arithmetic": "floor(6)=6; (6-4)/2=1; (20+1)^2*6/10000 = 441*6/10000 = 2646/10000 = 0.2646 -> 0.265"
+        },
+        {
+            "id": "jas-derived-6",
+            "label": "derived",
+            "note": "fractional length: floor(7.5)=7, half-centimetre length allowance",
+            "input": { "short_diameter_cm": 30, "long_diameter_cm": 30, "length_m": 7.5 },
+            "expected": 0.744,
+            "expected_class_cm": 30,
+            "arithmetic": "floor(7.5)=7; (7-4)/2=1.5; (30+1.5)^2*7.5/10000 = 992.25*7.5/10000 = 7441.875/10000 = 0.7441875 -> 0.744"
+        },
+        {
+            "id": "jas-derived-7",
+            "label": "derived",
+            "note": "classes over 40 cm step by 8 cm of long diameter",
+            "input": { "short_diameter_cm": 44, "long_diameter_cm": 52, "length_m": 8 },
+            "expected": 1.843,
+            "expected_class_cm": 46,
+            "arithmetic": "diff 52-44=8; floor(8/8)=1; class 46. floor(8)=8; (8-4)/2=2; (46+2)^2*8/10000 = 2304*8/10000 = 18432/10000 = 1.8432 -> 1.843"
+        },
+        {
+            "id": "jas-derived-8",
+            "label": "derived",
+            "note": "class 40 still steps by 6 cm, not 8",
+            "input": { "short_diameter_cm": 40.9, "long_diameter_cm": 52, "length_m": 4 },
+            "expected": 0.774,
+            "expected_class_cm": 44,
+            "arithmetic": "floor(40.9)=40, even; diff 52-40=12; floor(12/6)=2; class 44. 44^2*4/10000 = 7744/10000 = 0.7744 -> 0.774"
+        },
+        {
+            "id": "jas-derived-9",
+            "label": "derived",
+            "note": "half-even tie: 0.0525 rounds to 0.052 (even), not 0.053",
+            "input": { "short_diameter_cm": 10, "long_diameter_cm": 10, "length_m": 5.25 },
+            "expected": 0.052,
+            "expected_class_cm": 10,
+            "arithmetic": "10^2*5.25/10000 = 525/10000 = 0.0525 -> tie, round to even -> 0.052"
+        },
+        {
+            "id": "jas-derived-10",
+            "label": "derived",
+            "note": "half-even tie: 0.0535 rounds to 0.054 (even)",
+            "input": { "short_diameter_cm": 10, "long_diameter_cm": 10, "length_m": 5.35 },
+            "expected": 0.054,
+            "expected_class_cm": 10,
+            "arithmetic": "10^2*5.35/10000 = 535/10000 = 0.0535 -> tie, round to even -> 0.054"
+        },
+        {
+            "id": "jas-derived-11",
+            "label": "derived",
+            "note": "legacy quirk kept from production: a short diameter under 1 cm floors to a class of 0, which is replaced by 10 cm",
+            "input": { "short_diameter_cm": 0.5, "long_diameter_cm": 0.5, "length_m": 4 },
+            "expected": 0.04,
+            "expected_class_cm": 0,
+            "arithmetic": "floor(0.5)=0, so the class function returns 0; the volume step then substitutes 10 cm: 10^2*4/10000 = 0.04"
+        }
+    ]
+}

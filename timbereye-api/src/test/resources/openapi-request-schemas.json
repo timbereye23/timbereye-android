@@ -1,0 +1,1043 @@
+{
+    "source": "the Timbereye OpenAPI document",
+    "sourceSha256": "03394289d7188e62407a410eae8bdf4da6d09fd84bc9c8333f9e1377a7079779",
+    "roots": [
+        "ScanCreate",
+        "ScanItemsRequest",
+        "ObservationsRequest",
+        "CreateImageRequest",
+        "ScanImageUpload",
+        "GroupWeightInput"
+    ],
+    "schemas": {
+        "ScanCreate": {
+            "type": "object",
+            "properties": {
+                "client_id": {
+                    "type": "string",
+                    "description": "Your durable id for this scan (the SDKs use the journal's id). Posting the same `client_id` again returns the existing scan when `method`, `intent`, `group_id` and `replaces_scan_id` match, else 409 `client_id_conflict`."
+                },
+                "method": {
+                    "$ref": "#/components/schemas/ScanMethod"
+                },
+                "intent": {
+                    "$ref": "#/components/schemas/QrCountIntent"
+                },
+                "group_id": {
+                    "type": "string",
+                    "pattern": "^grp_"
+                },
+                "device": {
+                    "$ref": "#/components/schemas/ScanDevice"
+                },
+                "sdk": {
+                    "$ref": "#/components/schemas/ScanSdk"
+                },
+                "models": {
+                    "type": "object",
+                    "properties": {
+                        "detector": {
+                            "$ref": "#/components/schemas/ModelRef"
+                        }
+                    },
+                    "description": "Models used."
+                },
+                "location": {
+                    "$ref": "#/components/schemas/Location"
+                },
+                "replaces_scan_id": {
+                    "type": "string",
+                    "pattern": "^scn_",
+                    "description": "Remove the items of this earlier scan atomically when this scan is submitted. Used for rescans of untagged logs, which cannot be matched."
+                },
+                "started_at": {
+                    "type": "string",
+                    "format": "date-time"
+                },
+                "metadata": {
+                    "$ref": "#/components/schemas/Metadata"
+                },
+                "app_version": {
+                    "type": "string",
+                    "description": "Version of the host app that took the scan. Stored with the device and copied into the provenance of the scan's measurements."
+                }
+            },
+            "description": "Body for creating a scan. `intent` is required when `method` is `qr_count`. `group_id` is required for `qr_count` and `photo_count`, whose results belong to a group, and may be omitted for `qr_scale` and `ar_scale`.",
+            "required": ["method"],
+            "examples": [
+                {
+                    "method": "photo_count",
+                    "group_id": "grp_7QxV3m"
+                }
+            ]
+        },
+        "ScanMethod": {
+            "type": "string",
+            "enum": ["qr_scale", "ar_scale", "qr_count", "photo_count"],
+            "description": "Capture method. `qr_scale`: measure logs scaled by a QR tag. `ar_scale`: measure untagged logs with AR scale. `qr_count`: count QR-tagged logs and reconcile against the group. `photo_count`: count logs in one or more group images of a group. Server-side counting is not available in the current build: the count is the number of detections the client supplied on the scan's group images (`detections` on `POST /images`; the multipart upload carries none), and the status ends at `estimated`. `scan.refined` is never sent for a `photo_count` scan."
+        },
+        "QrCountIntent": {
+            "type": "string",
+            "enum": ["add", "remove", "verify"],
+            "description": "What a `qr_count` scan does against the group. `add` creates items for unknown tags, with an `assigned` measurement from the group's spec, and moves items of known tags in from other groups (not with a publishable key: 409 `item_move_not_allowed`); `remove` takes matched items out of the group; `verify` only reports, including the group's items that were not seen. A publishable key may use `add` only."
+        },
+        "ScanDevice": {
+            "type": "object",
+            "properties": {
+                "platform": {
+                    "type": "string",
+                    "description": "e.g. `ios`."
+                },
+                "model": {
+                    "type": "string",
+                    "description": "Device model."
+                },
+                "os": {
+                    "type": "string",
+                    "description": "OS version."
+                },
+                "app_version": {
+                    "type": "string",
+                    "description": "Host app version."
+                }
+            },
+            "description": "Device that took the scan."
+        },
+        "ScanSdk": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "type": "string",
+                    "description": "SDK name."
+                },
+                "version": {
+                    "type": "string",
+                    "description": "SDK version."
+                }
+            },
+            "description": "SDK that produced the scan. Scans created through the legacy GraphQL path report `legacy-ios`."
+        },
+        "ModelRef": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "string",
+                    "description": "Model identifier.",
+                    "examples": ["log-detector"]
+                },
+                "version": {
+                    "type": "string",
+                    "description": "Model version.",
+                    "examples": ["2.1.0"]
+                }
+            },
+            "description": "A model and its version. Recorded on every measurement as `id@version`.",
+            "required": ["id", "version"]
+        },
+        "Location": {
+            "type": "object",
+            "properties": {
+                "lat": {
+                    "type": "number",
+                    "description": "Latitude, WGS84 degrees.",
+                    "minimum": -90,
+                    "maximum": 90
+                },
+                "lon": {
+                    "type": "number",
+                    "description": "Longitude, WGS84 degrees.",
+                    "minimum": -180,
+                    "maximum": 180
+                },
+                "accuracy_m": {
+                    "type": ["number", "null"],
+                    "description": "Horizontal accuracy reported by the device, in metres."
+                },
+                "captured_at": {
+                    "type": "string",
+                    "format": "date-time",
+                    "description": "When the fix was taken."
+                }
+            },
+            "description": "A device location fix. The API never infers a location; the field is null when permission was denied.",
+            "required": ["lat", "lon"],
+            "examples": [
+                {
+                    "lat": -0.8037,
+                    "lon": 11.6094,
+                    "accuracy_m": 5,
+                    "captured_at": "2027-02-03T14:02:40Z"
+                }
+            ]
+        },
+        "Metadata": {
+            "type": "object",
+            "description": "Free-form string map for your own data (an ERP booking number, a yard row). At most 50 keys; keys up to 40 characters; values up to 500 characters. Use this instead of asking for customer-specific fields. On update, supplied keys are merged into the existing map and a key set to an empty string is removed.",
+            "maxProperties": 50,
+            "propertyNames": {
+                "maxLength": 40
+            },
+            "additionalProperties": {
+                "type": "string",
+                "maxLength": 500
+            },
+            "examples": [
+                {
+                    "erp_booking": "BK-2231"
+                }
+            ]
+        },
+        "ScanItemsRequest": {
+            "type": "object",
+            "properties": {
+                "items": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/components/schemas/ScanItemInput"
+                    },
+                    "description": "Items from the device, batched.",
+                    "minItems": 1,
+                    "maxItems": 100
+                }
+            },
+            "description": "Device estimates for a scan, at most 100 items. Idempotent per scan and item `client_id`: send a stable `Idempotency-Key` per batch (`<scan client id>:batch:<n>` in the SDK protocol), but a batch posted again under any key stores nothing twice.",
+            "required": ["items"],
+            "examples": [
+                {
+                    "items": [
+                        {
+                            "client_id": "c6f1e2a4-3d58-4a8e-9b1c-0f6e7d2a9b11",
+                            "tag": {
+                                "payload": "TE-4F7K2Q1",
+                                "symbology": "qr",
+                                "side_mm": 62
+                            },
+                            "species": "PINE_TAEDA",
+                            "length": {
+                                "value_m": 11.8,
+                                "source": "group_default"
+                            },
+                            "measurement": {
+                                "stage": "device_estimate",
+                                "method": "qr_scale",
+                                "diameter_short_m": 0.231,
+                                "diameter_long_m": 0.247,
+                                "scale": {
+                                    "source": "qr_tag",
+                                    "m_per_unit_x": 0.512,
+                                    "m_per_unit_y": 0.509
+                                },
+                                "image_id": "img_K3s9"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "ScanItemInput": {
+            "type": "object",
+            "properties": {
+                "client_id": {
+                    "type": "string",
+                    "description": "Your id for this item (the journal's). With the scan it identifies the item and its measurement: the same item sent again returns the stored one and adds no second measurement."
+                },
+                "tag": {
+                    "$ref": "#/components/schemas/Tag"
+                },
+                "species": {
+                    "type": "string"
+                },
+                "length": {
+                    "$ref": "#/components/schemas/ItemLengthInput"
+                },
+                "grade": {
+                    "type": "string"
+                },
+                "measurement": {
+                    "$ref": "#/components/schemas/MeasurementInput"
+                },
+                "metadata": {
+                    "$ref": "#/components/schemas/Metadata"
+                },
+                "allow_move": {
+                    "type": "boolean",
+                    "description": "A tagged log already recorded in another group of the account is moved into this scan's group (the worker confirmed it after a 409 `item_move_not_allowed`). Honoured for phones signed in to the Timbereye app (device sign-in); secret and restricted keys and capture tokens move without it, and a publishable key never moves a log. The move keeps the log's measurements and history, emits `item.updated` and the old group's next `group.measured`, and is recorded in the audit log (`item.moved`)."
+                }
+            },
+            "description": "One item inside a scan batch. Omitted species, length and grade come from the group's `defaults`, with `source: group_default`.",
+            "required": ["client_id"]
+        },
+        "Tag": {
+            "type": "object",
+            "properties": {
+                "payload": {
+                    "type": "string",
+                    "description": "The text encoded in the QR tag.",
+                    "examples": ["TE-4F7K2Q1"]
+                },
+                "symbology": {
+                    "type": "string",
+                    "const": "qr",
+                    "description": "Always `qr` in v1."
+                },
+                "side_mm": {
+                    "type": ["number", "null"],
+                    "description": "Printed side length of the QR tag in millimetres. Used as the scale reference.",
+                    "examples": [62]
+                }
+            },
+            "description": "A physical tag on the log end. Payloads are unique within your account among active items.",
+            "required": ["payload", "symbology"]
+        },
+        "ItemLengthInput": {
+            "description": "Length input for items: `{ value, unit }` or `{ value_m }`, optionally with `source`. `source` is normally set by the server (`operator` on `PATCH /items/{id}`, `bulk` on bulk update). A capture client may send `operator` (the user typed the length; the default when `source` is omitted), `group_default` (the length was taken from the group spec the host app supplied) or `measured` (a device measured it); the server validates the value, stores it as sent and does not compare the number with the group spec. `bulk` is refused with 400 `parameter_invalid`. Omit the length entirely to get the group's default length with source `group_default`.",
+            "oneOf": [
+                {
+                    "type": "object",
+                    "title": "ItemLengthWithUnit",
+                    "properties": {
+                        "value": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "description": "Numeric value."
+                        },
+                        "unit": {
+                            "$ref": "#/components/schemas/LengthUnit"
+                        },
+                        "source": {
+                            "$ref": "#/components/schemas/LengthSource"
+                        }
+                    },
+                    "required": ["value", "unit"],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "title": "ItemLengthInMetres",
+                    "properties": {
+                        "value_m": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "description": "Length in metres."
+                        },
+                        "source": {
+                            "$ref": "#/components/schemas/LengthSource"
+                        }
+                    },
+                    "required": ["value_m"],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "LengthUnit": {
+            "type": "string",
+            "enum": ["m", "cm", "ft", "in"],
+            "description": "Unit accepted on length inputs. Values are converted to metres; the as-entered value is kept in `entered`."
+        },
+        "LengthSource": {
+            "type": "string",
+            "enum": ["operator", "group_default", "bulk", "measured"],
+            "description": "Where the length came from. `operator` is a manual edit, `group_default` the group spec, `bulk` a bulk update, `measured` the capture."
+        },
+        "MeasurementInput": {
+            "type": "object",
+            "properties": {
+                "stage": {
+                    "type": "string",
+                    "enum": ["device_estimate", "assigned"],
+                    "description": "Stage. Capture clients send `device_estimate`, or `assigned` for a nominal class."
+                },
+                "method": {
+                    "$ref": "#/components/schemas/MeasurementMethod"
+                },
+                "diameter_short_m": {
+                    "type": "number",
+                    "description": "Short diameter in metres.",
+                    "exclusiveMinimum": 0
+                },
+                "diameter_long_m": {
+                    "type": "number",
+                    "description": "Long diameter in metres.",
+                    "exclusiveMinimum": 0
+                },
+                "perimeter": {
+                    "$ref": "#/components/schemas/Perimeter"
+                },
+                "scale": {
+                    "$ref": "#/components/schemas/Scale"
+                },
+                "quality": {
+                    "$ref": "#/components/schemas/Quality"
+                },
+                "provenance": {
+                    "$ref": "#/components/schemas/ProvenanceInput"
+                },
+                "image_id": {
+                    "type": "string",
+                    "pattern": "^img_",
+                    "description": "An item image that was uploaded earlier, of this scan and of the item being measured; see `POST /scans/{id}/items`."
+                },
+                "tag_corners": {
+                    "$ref": "#/components/schemas/TagCorners"
+                },
+                "diameter_lines": {
+                    "$ref": "#/components/schemas/DiameterLines"
+                },
+                "measured_rect": {
+                    "$ref": "#/components/schemas/NormalizedBox",
+                    "description": "The log's box in the measured crop, normalised. Evidence only."
+                }
+            },
+            "description": "A measurement supplied by a device. Provenance fields you omit are filled from the scan; the actor is set by the server and is not accepted. `perimeter`, `tag_corners`, `diameter_lines` and `measured_rect` are evidence the capture engine produced: stored and returned, never computed on.",
+            "required": ["stage", "method"]
+        },
+        "MeasurementMethod": {
+            "type": "string",
+            "enum": ["qr_scale", "ar_scale", "assigned", "manual"],
+            "description": "`qr_scale`: scaled from a QR tag. `ar_scale`: scaled with an AR plane raycast (no tag). `assigned`: a nominal class. `manual`: a person entered it."
+        },
+        "Perimeter": {
+            "type": "array",
+            "items": {
+                "type": "array",
+                "items": {
+                    "type": "number",
+                    "description": "Coordinate."
+                },
+                "description": "One `[x, y]` point.",
+                "minItems": 2,
+                "maxItems": 2
+            },
+            "description": "A normalised polygon outlining the log end: at least 3 `[x, y]` points. A server-refined perimeter has exactly 50 points; a device may send any number from 3 up, which is stored and returned as sent. A server-refined measurement's diameters are measured across it.",
+            "minItems": 3
+        },
+        "Scale": {
+            "type": "object",
+            "properties": {
+                "source": {
+                    "type": "string",
+                    "enum": ["qr_tag", "ar_raycast", "legacy"],
+                    "description": "`qr_tag` (the tag's printed size), `ar_raycast` (AR plane raycast) or `legacy` (measurements recorded before the platform, scale unknown)."
+                },
+                "side_mm": {
+                    "type": ["number", "null"],
+                    "description": "QR tag side in mm when `source` is `qr_tag`."
+                },
+                "m_per_unit_x": {
+                    "type": "number",
+                    "description": "Metres per perimeter unit along x."
+                },
+                "m_per_unit_y": {
+                    "type": "number",
+                    "description": "Metres per perimeter unit along y."
+                }
+            },
+            "description": "How perimeter units convert to metres. The two factors differ when the tag is viewed at an angle.",
+            "required": ["source", "m_per_unit_x", "m_per_unit_y"]
+        },
+        "Quality": {
+            "type": "object",
+            "properties": {
+                "confidence": {
+                    "type": ["number", "null"],
+                    "description": "Overall confidence, 0 to 1."
+                },
+                "detection_confidence": {
+                    "type": ["number", "null"],
+                    "minimum": 0,
+                    "maximum": 1,
+                    "description": "Device estimates: The log detector's own score, 0 to 1, for the box the phone measured the log in (the centre-log box of its last detection before measuring). How sure the detector was that the box is a log end: use it to rank logs or flag low ones for a look. It is not an accuracy of the diameters, not the probability that the measurement is right, and not comparable across detector versions (`provenance.detector`). Null when the phone sent none (counted tags, logs from app builds that did not send it, other clients)."
+                },
+                "rejection_gates": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "number"
+                    },
+                    "description": "Scores from the capture quality gates, keyed by gate name. The keys below are the ones the SDK engines emit (all optional); other keys are allowed and kept. Values are numbers; a flag is 1 or 0.",
+                    "properties": {
+                        "average_endpoint_confidence": {
+                            "type": "number",
+                            "description": "AR scale: the mean confidence, 0 to 1, of the four endpoint raycasts that measured the two diameters. Higher is better."
+                        },
+                        "spread_ratio": {
+                            "type": "number",
+                            "description": "AR scale: the depth spread of the endpoints divided by the spread the engine allows. Above 1 the spread is more than allowed; lower is better."
+                        },
+                        "estimated_plane_hit_count": {
+                            "type": "number",
+                            "description": "AR scale: how many of the endpoint raycasts hit an estimated plane rather than a measured surface (a whole number, 0 to 4)."
+                        },
+                        "class_bucket_in": {
+                            "type": "number",
+                            "description": "The diameter class bucket in inches that the short diameter fell in (a whole number)."
+                        },
+                        "severe_under_measure": {
+                            "type": "number",
+                            "description": "1 when the engine judged the log severely under-measured (both diameters very small, or a small log with low confidence or high spread), else 0.",
+                            "enum": [0, 1]
+                        }
+                    },
+                    "x-free-form-keys": true
+                }
+            },
+            "description": "Confidence and rejection-gate scores, where available."
+        },
+        "ProvenanceInput": {
+            "type": "object",
+            "description": "Provenance a capture client may supply with a measurement. Every field is optional; omitted fields are filled from the scan (detector, SDK, app version, device model, OS). The `actor` is not accepted: the server sets it from the credential, and sending it is 400 `parameter_unknown`.",
+            "properties": {
+                "detector": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/components/schemas/ModelRef"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "segmenter": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/components/schemas/ModelRef"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "sdk_version": {
+                    "type": ["string", "null"],
+                    "description": "SDK name and version."
+                },
+                "app_version": {
+                    "type": ["string", "null"],
+                    "description": "Host app version."
+                },
+                "device_model": {
+                    "type": ["string", "null"],
+                    "description": "Device model."
+                },
+                "os": {
+                    "type": ["string", "null"],
+                    "description": "Operating system and version."
+                }
+            },
+            "additionalProperties": false
+        },
+        "TagCorners": {
+            "type": "array",
+            "description": "The four corners of the printed QR tag as the engine found them, normalised to the item image's upright space, in the engine's order. Evidence only.",
+            "items": {
+                "type": "array",
+                "items": {
+                    "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2,
+                "description": "One `[x, y]` point."
+            },
+            "minItems": 4,
+            "maxItems": 4
+        },
+        "DiameterLines": {
+            "type": "array",
+            "description": "The two diameter line segments the engine measured, in the engine's order (not necessarily short then long), each as its two end points `[[x1, y1], [x2, y2]]`, normalised to the item image's upright space. Evidence only.",
+            "items": {
+                "type": "array",
+                "items": {
+                    "type": "array",
+                    "items": {
+                        "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                },
+                "minItems": 2,
+                "maxItems": 2,
+                "description": "One segment: two `[x, y]` points."
+            },
+            "minItems": 2,
+            "maxItems": 2
+        },
+        "NormalizedBox": {
+            "type": "object",
+            "properties": {
+                "x": {
+                    "type": "number",
+                    "description": "Left edge, 0 to 1 as a fraction of image width.",
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "y": {
+                    "type": "number",
+                    "description": "Top edge, 0 to 1 as a fraction of image height.",
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "width": {
+                    "type": "number",
+                    "description": "Box width as a fraction of image width.",
+                    "minimum": 0,
+                    "maximum": 1
+                },
+                "height": {
+                    "type": "number",
+                    "description": "Box height as a fraction of image height.",
+                    "minimum": 0,
+                    "maximum": 1
+                }
+            },
+            "description": "A rectangle in normalised image coordinates, origin at the top-left corner.",
+            "required": ["x", "y", "width", "height"]
+        },
+        "ObservationsRequest": {
+            "type": "object",
+            "properties": {
+                "observations": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/components/schemas/Observation"
+                    },
+                    "description": "Tags seen, deduplicated by payload by the device.",
+                    "minItems": 1,
+                    "maxItems": 500
+                }
+            },
+            "description": "Tags read during a `qr_count` scan, at most 500 per request. The server reconciles them against the group on submit. Idempotent by tag payload: a tag the scan already recorded is not counted again, whatever the `Idempotency-Key`.",
+            "required": ["observations"]
+        },
+        "Observation": {
+            "type": "object",
+            "properties": {
+                "payload": {
+                    "type": "string",
+                    "description": "Tag payload read from the QR code.",
+                    "examples": ["TE-4F7K2Q1"]
+                },
+                "symbology": {
+                    "type": "string",
+                    "const": "qr"
+                },
+                "observed_at": {
+                    "type": "string",
+                    "format": "date-time",
+                    "description": "When the tag was seen."
+                },
+                "location": {
+                    "$ref": "#/components/schemas/Location"
+                },
+                "sightings": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "How many camera frames reported this tag, when the device counted them. Evidence: stored with the scan (the highest count reported per tag), never counted into `matched` or `unknown`."
+                },
+                "allow_move": {
+                    "type": "boolean",
+                    "description": "As an item's `allow_move`: the log with this tag, recorded in another group of the account, is moved into this scan's group (a phone signed in to the Timbereye app, after the worker confirmed)."
+                }
+            },
+            "description": "One tag seen during a `qr_count` scan.",
+            "required": ["payload"]
+        },
+        "CreateImageRequest": {
+            "description": "States the `subject` and the matching `group_id` or `item_id`.",
+            "oneOf": [
+                {
+                    "$ref": "#/components/schemas/CreateGroupImage"
+                },
+                {
+                    "$ref": "#/components/schemas/CreateItemImage"
+                }
+            ],
+            "discriminator": {
+                "propertyName": "subject",
+                "mapping": {
+                    "group": "#/components/schemas/CreateGroupImage",
+                    "item": "#/components/schemas/CreateItemImage"
+                }
+            }
+        },
+        "CreateGroupImage": {
+            "type": "object",
+            "properties": {
+                "client_id": {
+                    "type": "string"
+                },
+                "scan_id": {
+                    "type": "string",
+                    "pattern": "^scn_"
+                },
+                "sha256": {
+                    "type": "string",
+                    "description": "SHA-256 of the file as lowercase hex. The server verifies it on completion.",
+                    "pattern": "^[a-f0-9]{64}$"
+                },
+                "content_length": {
+                    "type": "integer",
+                    "description": "Size in bytes.",
+                    "minimum": 1
+                },
+                "content_type": {
+                    "type": "string",
+                    "description": "MIME type of the file.",
+                    "examples": ["image/jpeg"]
+                },
+                "width": {
+                    "type": "integer",
+                    "description": "Width in pixels."
+                },
+                "height": {
+                    "type": "integer",
+                    "description": "Height in pixels."
+                },
+                "location": {
+                    "$ref": "#/components/schemas/Location"
+                },
+                "captured_at": {
+                    "type": "string",
+                    "format": "date-time"
+                },
+                "subject": {
+                    "type": "string",
+                    "const": "group"
+                },
+                "group_id": {
+                    "type": "string",
+                    "pattern": "^grp_"
+                },
+                "caption": {
+                    "type": "string",
+                    "maxLength": 500,
+                    "description": "What the person who took the photo wrote about it."
+                },
+                "kind": {
+                    "$ref": "#/components/schemas/GroupImageKind"
+                },
+                "detections": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "box": {
+                                "$ref": "#/components/schemas/NormalizedBox"
+                            },
+                            "item_id": {
+                                "type": ["string", "null"]
+                            },
+                            "confidence": {
+                                "type": "number"
+                            }
+                        },
+                        "required": ["box"]
+                    },
+                    "description": "Boxes the device found, optional."
+                }
+            },
+            "description": "Starts an upload of a group image.",
+            "required": ["subject", "group_id", "kind", "sha256", "content_length"]
+        },
+        "GroupImageKind": {
+            "type": "string",
+            "enum": [
+                "frame",
+                "load_face",
+                "container_door",
+                "pile",
+                "seal",
+                "other",
+                "bundle_end",
+                "bundle_far_end",
+                "label",
+                "tally_sheet",
+                "unit_edge",
+                "overview",
+                "weigh_ticket",
+                "damage"
+            ],
+            "description": "What a group image shows. `frame` is a camera frame that items were detected in. Lumber and panels add `bundle_end` (the squared end of a bundle), `bundle_far_end`, `label` (the bundle's or unit's tag or label), `tally_sheet` (a photo of a paper tally) and `unit_edge` (a panel unit's edge). For every product, `overview`, `weigh_ticket` (a weighbridge ticket, beside the group's weight) and `damage`. Photos can be added to a group at any time, also from a phone (publishable key, device sign-in or capture token) for a group it may capture into."
+        },
+        "CreateItemImage": {
+            "type": "object",
+            "properties": {
+                "client_id": {
+                    "type": "string"
+                },
+                "scan_id": {
+                    "type": "string",
+                    "pattern": "^scn_"
+                },
+                "sha256": {
+                    "type": "string",
+                    "description": "SHA-256 of the file as lowercase hex. The server verifies it on completion.",
+                    "pattern": "^[a-f0-9]{64}$"
+                },
+                "content_length": {
+                    "type": "integer",
+                    "description": "Size in bytes.",
+                    "minimum": 1
+                },
+                "content_type": {
+                    "type": "string",
+                    "description": "MIME type of the file.",
+                    "examples": ["image/jpeg"]
+                },
+                "width": {
+                    "type": "integer",
+                    "description": "Width in pixels."
+                },
+                "height": {
+                    "type": "integer",
+                    "description": "Height in pixels."
+                },
+                "location": {
+                    "$ref": "#/components/schemas/Location"
+                },
+                "captured_at": {
+                    "type": "string",
+                    "format": "date-time"
+                },
+                "subject": {
+                    "type": "string",
+                    "const": "item"
+                },
+                "item_id": {
+                    "type": "string",
+                    "pattern": "^itm_"
+                },
+                "kind": {
+                    "$ref": "#/components/schemas/ItemImageKind"
+                },
+                "source_image_id": {
+                    "type": "string",
+                    "pattern": "^img_"
+                },
+                "region": {
+                    "$ref": "#/components/schemas/NormalizedBox"
+                }
+            },
+            "description": "Starts an upload of an item image.",
+            "required": ["subject", "item_id", "kind", "sha256", "content_length"]
+        },
+        "ItemImageKind": {
+            "type": "string",
+            "enum": ["log_end", "tag", "defect", "other"],
+            "description": "What an item image shows."
+        },
+        "ScanImageUpload": {
+            "description": "Multipart body for the one-request upload: the JPEG (at most 10 MB) with its metadata. For a group image the group is the scan's group. `kind` is a group image kind when `subject` is `group` and an item image kind when it is `item`. Parts that carry structures (`location`, `region`, `detections`) are JSON text.",
+            "oneOf": [
+                {
+                    "type": "object",
+                    "title": "ScanGroupImageUpload",
+                    "properties": {
+                        "subject": {
+                            "type": "string",
+                            "const": "group"
+                        },
+                        "kind": {
+                            "$ref": "#/components/schemas/GroupImageKind"
+                        },
+                        "client_id": {
+                            "type": "string"
+                        },
+                        "captured_at": {
+                            "type": "string",
+                            "format": "date-time"
+                        },
+                        "sha256": {
+                            "type": "string",
+                            "pattern": "^[a-f0-9]{64}$",
+                            "description": "SHA-256 of the file as lowercase hex. Checked against the bytes received: a difference is 409 `upload_hash_mismatch` and nothing is stored."
+                        },
+                        "width": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "description": "Width in pixels."
+                        },
+                        "height": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "description": "Height in pixels."
+                        },
+                        "location": {
+                            "type": "string",
+                            "contentMediaType": "application/json",
+                            "description": "A `Location` as JSON: the fix at capture."
+                        },
+                        "detections": {
+                            "type": "string",
+                            "contentMediaType": "application/json",
+                            "description": "A JSON array of `{ box, item_id, confidence }`: the logs the device found in this group image (counted by a `photo_count` scan)."
+                        },
+                        "file": {
+                            "type": "string",
+                            "contentMediaType": "image/jpeg",
+                            "contentEncoding": "binary",
+                            "description": "The JPEG, at most 10 MB."
+                        }
+                    },
+                    "required": ["subject", "kind", "file"]
+                },
+                {
+                    "type": "object",
+                    "title": "ScanItemImageUpload",
+                    "properties": {
+                        "subject": {
+                            "type": "string",
+                            "const": "item"
+                        },
+                        "kind": {
+                            "$ref": "#/components/schemas/ItemImageKind"
+                        },
+                        "item_id": {
+                            "type": "string",
+                            "pattern": "^itm_",
+                            "description": "The item the image shows (`itm_...`). Send this or `item_client_id`, exactly one."
+                        },
+                        "client_id": {
+                            "type": "string"
+                        },
+                        "captured_at": {
+                            "type": "string",
+                            "format": "date-time"
+                        },
+                        "sha256": {
+                            "type": "string",
+                            "pattern": "^[a-f0-9]{64}$",
+                            "description": "SHA-256 of the file as lowercase hex. Checked against the bytes received: a difference is 409 `upload_hash_mismatch` and nothing is stored."
+                        },
+                        "width": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "description": "Width in pixels."
+                        },
+                        "height": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "description": "Height in pixels."
+                        },
+                        "location": {
+                            "type": "string",
+                            "contentMediaType": "application/json",
+                            "description": "A `Location` as JSON: the fix at capture."
+                        },
+                        "region": {
+                            "type": "string",
+                            "contentMediaType": "application/json",
+                            "description": "A `NormalizedBox` as JSON: where this crop lies in its source image."
+                        },
+                        "source_image_id": {
+                            "type": "string",
+                            "pattern": "^img_",
+                            "description": "The group image this crop was taken from."
+                        },
+                        "item_client_id": {
+                            "type": "string",
+                            "description": "The `client_id` the item was sent with in this scan. Use this or `item_id`, not both."
+                        },
+                        "file": {
+                            "type": "string",
+                            "contentMediaType": "image/jpeg",
+                            "contentEncoding": "binary",
+                            "description": "The JPEG, at most 10 MB."
+                        }
+                    },
+                    "required": ["subject", "kind", "file"]
+                }
+            ]
+        },
+        "GroupWeightInput": {
+            "description": "Weight to set: `net` (optionally with `gross` and `tare`, which must then agree exactly: net equals gross less tare, else 422 `weight_inconsistent`, `param: net`), or `gross` and `tare` without `net` (net is derived). A tare above gross is 422 `weight_inconsistent`, `param: tare`. All numbers share one `unit`. Timbereye does not talk to weighbridges; you or the field user enter the ticket.",
+            "oneOf": [
+                {
+                    "type": "object",
+                    "title": "GroupWeightNet",
+                    "properties": {
+                        "net": {
+                            "type": "number",
+                            "minimum": 0,
+                            "description": "Net weight in `unit`."
+                        },
+                        "gross": {
+                            "type": "number",
+                            "minimum": 0,
+                            "description": "Gross weight in `unit`."
+                        },
+                        "tare": {
+                            "type": "number",
+                            "minimum": 0,
+                            "description": "Tare weight in `unit`."
+                        },
+                        "unit": {
+                            "$ref": "#/components/schemas/WeightUnit"
+                        },
+                        "ticket_ref": {
+                            "type": "string",
+                            "description": "Scale ticket number."
+                        },
+                        "weighed_at": {
+                            "type": "string",
+                            "format": "date-time",
+                            "description": "When the load was weighed."
+                        },
+                        "ticket_image_id": {
+                            "type": "string",
+                            "description": "The photo of the ticket: a group image of this group, normally kind `weigh_ticket` (upload it first with `POST /images`)."
+                        }
+                    },
+                    "required": ["net", "unit"],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "title": "GroupWeightGrossTare",
+                    "properties": {
+                        "gross": {
+                            "type": "number",
+                            "minimum": 0,
+                            "description": "Gross weight in `unit`."
+                        },
+                        "tare": {
+                            "type": "number",
+                            "minimum": 0,
+                            "description": "Tare weight in `unit`."
+                        },
+                        "unit": {
+                            "$ref": "#/components/schemas/WeightUnit"
+                        },
+                        "ticket_ref": {
+                            "type": "string",
+                            "description": "Scale ticket number."
+                        },
+                        "weighed_at": {
+                            "type": "string",
+                            "format": "date-time",
+                            "description": "When the load was weighed."
+                        },
+                        "ticket_image_id": {
+                            "type": "string",
+                            "description": "The photo of the ticket: a group image of this group, normally kind `weigh_ticket` (upload it first with `POST /images`)."
+                        }
+                    },
+                    "required": ["gross", "tare", "unit"],
+                    "additionalProperties": false
+                }
+            ],
+            "examples": [
+                {
+                    "gross": 52480,
+                    "tare": 14120,
+                    "unit": "lb",
+                    "ticket_ref": "WT-88213",
+                    "weighed_at": "2027-02-03T15:20:00Z"
+                }
+            ]
+        },
+        "WeightUnit": {
+            "type": "string",
+            "enum": ["kg", "lb", "t", "short_ton"],
+            "description": "Unit accepted on weight inputs. `t` is the metric tonne (1000 kg); `short_ton` is 2000 lb. A bare `ton` is rejected with 422 `unit_ambiguous`."
+        }
+    }
+}

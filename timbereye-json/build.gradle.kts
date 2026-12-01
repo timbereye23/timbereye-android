@@ -1,0 +1,32 @@
+// Copyright 2026 Timbereye, Inc.
+// SPDX-License-Identifier: Apache-2.0
+
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
+plugins {
+    kotlin("jvm")
+    // Android Lint over the JVM code (NewApi against the app's minSdk 24); no Android types are used.
+    id("com.android.lint")
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+kotlin {
+    explicitApi()
+    compilerOptions {
+        jvmTarget.set(JvmTarget.JVM_17)
+        freeCompilerArgs.addAll("-Xjdk-release=17")
+    }
+}
+
+dependencies {
+    testImplementation(kotlin("test"))
+}
+
+tasks.test {
+    useJUnitPlatform()
+    testLogging { events("failed"); showStandardStreams = true }
+}

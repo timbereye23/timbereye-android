@@ -1,0 +1,5563 @@
+{
+    "cases": [
+        {
+            "expected": {
+                "counted": [
+                    "TAG-18",
+                    "TAG-2",
+                    "TAG-22",
+                    "TAG-15",
+                    "TAG-13",
+                    "TAG-30",
+                    "TAG-3",
+                    "TAG-5",
+                    "TAG-23",
+                    "TAG-14",
+                    "TAG-1",
+                    "TAG-17",
+                    "TAG-27",
+                    "TAG-25",
+                    "TAG-10"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-22"],
+                        "fresh": ["TAG-18", "TAG-2", "TAG-22", "TAG-28"]
+                    },
+                    {
+                        "accepted": ["TAG-18", "TAG-15", "TAG-2", "TAG-13"],
+                        "fresh": ["TAG-18", "TAG-15", "TAG-2", "TAG-13"]
+                    },
+                    {
+                        "accepted": ["TAG-30", "TAG-3", "TAG-5", "TAG-23"],
+                        "fresh": ["TAG-30", "TAG-3", "TAG-5", "TAG-23"]
+                    },
+                    {
+                        "accepted": ["TAG-14"],
+                        "fresh": ["TAG-14"]
+                    },
+                    {
+                        "accepted": ["TAG-1", "TAG-17"],
+                        "fresh": ["TAG-19", "TAG-1", "TAG-17"]
+                    },
+                    {
+                        "accepted": ["TAG-27", "TAG-25", "TAG-10"],
+                        "fresh": ["TAG-27", "TAG-25", "TAG-10"]
+                    }
+                ],
+                "item_ids_to_remove": ["itm_0_0"],
+                "items_to_create": [],
+                "matched": 1,
+                "matched_tags": ["TAG-27"],
+                "missing": 0,
+                "missing_tags": [],
+                "unknown": 14,
+                "unknown_tags": [
+                    "TAG-18",
+                    "TAG-2",
+                    "TAG-22",
+                    "TAG-15",
+                    "TAG-13",
+                    "TAG-30",
+                    "TAG-3",
+                    "TAG-5",
+                    "TAG-23",
+                    "TAG-14",
+                    "TAG-1",
+                    "TAG-17",
+                    "TAG-25",
+                    "TAG-10"
+                ]
+            },
+            "id": "sequence-0",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-18", "TAG-2", "TAG-28"],
+                        "payloads": ["TAG-18", "TAG-2", "TAG-22", "TAG-28"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-18", "TAG-15", "TAG-2", "TAG-13"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-30", "TAG-3", "TAG-13", "TAG-5", "TAG-23"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-14"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-19"],
+                        "payloads": ["TAG-19", "TAG-1", "TAG-17", "TAG-2"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-27", "TAG-3", "TAG-25", "TAG-10"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_0_0",
+                        "tag": "TAG-27"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-5",
+                    "TAG-21",
+                    "TAG-18",
+                    "TAG-10",
+                    "TAG-23",
+                    "TAG-29",
+                    "TAG-14",
+                    "TAG-17",
+                    "TAG-7",
+                    "TAG-24",
+                    "TAG-12",
+                    "TAG-19",
+                    "TAG-26",
+                    "TAG-15",
+                    "TAG-6",
+                    "TAG-16",
+                    "TAG-13"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-21", "TAG-18"],
+                        "fresh": ["TAG-5", "TAG-27", "TAG-21", "TAG-18"]
+                    },
+                    {
+                        "accepted": ["TAG-10", "TAG-23", "TAG-29", "TAG-14", "TAG-17"],
+                        "fresh": ["TAG-10", "TAG-23", "TAG-29", "TAG-14", "TAG-17"]
+                    },
+                    {
+                        "accepted": ["TAG-7"],
+                        "fresh": ["TAG-2", "TAG-7"]
+                    },
+                    {
+                        "accepted": ["TAG-24", "TAG-12"],
+                        "fresh": ["TAG-24", "TAG-12"]
+                    },
+                    {
+                        "accepted": ["TAG-19", "TAG-26", "TAG-15"],
+                        "fresh": ["TAG-19", "TAG-26", "TAG-15"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-6"],
+                        "fresh": ["TAG-1", "TAG-6"]
+                    },
+                    {
+                        "accepted": ["TAG-5", "TAG-16"],
+                        "fresh": ["TAG-1", "TAG-9", "TAG-5", "TAG-16"]
+                    },
+                    {
+                        "accepted": ["TAG-13"],
+                        "fresh": ["TAG-4", "TAG-13"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 1,
+                "missing_tags": ["TAG-28"],
+                "unknown": 17,
+                "unknown_tags": [
+                    "TAG-5",
+                    "TAG-21",
+                    "TAG-18",
+                    "TAG-10",
+                    "TAG-23",
+                    "TAG-29",
+                    "TAG-14",
+                    "TAG-17",
+                    "TAG-7",
+                    "TAG-24",
+                    "TAG-12",
+                    "TAG-19",
+                    "TAG-26",
+                    "TAG-15",
+                    "TAG-6",
+                    "TAG-16",
+                    "TAG-13"
+                ]
+            },
+            "id": "sequence-1",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-5", "TAG-27"],
+                        "payloads": ["TAG-5", "TAG-27", "TAG-21", "TAG-18"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-10", "TAG-23", "TAG-29", "TAG-14", "TAG-17"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-2"],
+                        "payloads": ["TAG-2", "TAG-7", "TAG-10", "TAG-7"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-24", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-18"],
+                        "payloads": ["TAG-19", "TAG-26", "TAG-18", "TAG-15"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": ["TAG-1"],
+                        "payloads": ["TAG-12", "TAG-21", "TAG-1", "TAG-6", "TAG-23"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-1", "TAG-7", "TAG-9"],
+                        "payloads": ["TAG-1", "TAG-7", "TAG-9", "TAG-5", "TAG-16"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-4", "TAG-24"],
+                        "payloads": ["TAG-4", "TAG-16", "TAG-24", "TAG-13"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_1_0",
+                        "tag": "TAG-28"
+                    },
+                    {
+                        "item_id": "itm_1_1",
+                        "tag": "TAG-28"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-19"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-19"],
+                        "fresh": ["TAG-19", "TAG-12", "TAG-25", "TAG-22"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 5,
+                "missing_tags": ["TAG-17", "TAG-1", "TAG-21", "TAG-8", "TAG-18"],
+                "unknown": 1,
+                "unknown_tags": ["TAG-19"]
+            },
+            "id": "sequence-2",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-12", "TAG-25", "TAG-22"],
+                        "payloads": ["TAG-19", "TAG-12", "TAG-25", "TAG-22"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_2_0",
+                        "tag": "TAG-17"
+                    },
+                    {
+                        "item_id": "itm_2_1",
+                        "tag": "TAG-1"
+                    },
+                    {
+                        "item_id": "itm_2_2",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_2_3",
+                        "tag": "TAG-8"
+                    },
+                    {
+                        "item_id": "itm_2_4",
+                        "tag": "TAG-18"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-21", "TAG-2", "TAG-4", "TAG-17", "TAG-7", "TAG-20", "TAG-12", "TAG-10"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-21", "TAG-2", "TAG-4"],
+                        "fresh": ["TAG-21", "TAG-2", "TAG-4"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-17"],
+                        "fresh": ["TAG-17"]
+                    },
+                    {
+                        "accepted": ["TAG-7", "TAG-20"],
+                        "fresh": ["TAG-7", "TAG-20"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": ["TAG-23"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-12"],
+                        "fresh": ["TAG-12"]
+                    },
+                    {
+                        "accepted": ["TAG-10"],
+                        "fresh": ["TAG-10"]
+                    }
+                ],
+                "item_ids_to_remove": ["itm_3_1", "itm_3_3", "itm_3_7"],
+                "items_to_create": [],
+                "matched": 3,
+                "matched_tags": ["TAG-17", "TAG-7", "TAG-20"],
+                "missing": 4,
+                "missing_tags": ["TAG-8", "TAG-18", "TAG-25", "TAG-23"],
+                "unknown": 5,
+                "unknown_tags": ["TAG-21", "TAG-2", "TAG-4", "TAG-12", "TAG-10"]
+            },
+            "id": "sequence-3",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-21", "TAG-2", "", "TAG-4"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [""],
+                        "payloads": ["", "TAG-17"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-7", "TAG-20"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-23"],
+                        "payloads": ["TAG-23"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-12", ""]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-21", "TAG-10"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_3_0",
+                        "tag": "TAG-8"
+                    },
+                    {
+                        "item_id": "itm_3_1",
+                        "tag": "TAG-17"
+                    },
+                    {
+                        "item_id": "itm_3_2",
+                        "tag": "TAG-8"
+                    },
+                    {
+                        "item_id": "itm_3_3",
+                        "tag": "TAG-20"
+                    },
+                    {
+                        "item_id": "itm_3_4",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_3_5",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_3_6",
+                        "tag": "TAG-23"
+                    },
+                    {
+                        "item_id": "itm_3_7",
+                        "tag": "TAG-7"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-28", "TAG-11", "TAG-20", "TAG-16", "TAG-5", "TAG-13"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-28", "TAG-11", "TAG-20"],
+                        "fresh": ["TAG-28", "TAG-11", "TAG-20", "TAG-23"]
+                    },
+                    {
+                        "accepted": ["TAG-16", "TAG-5", "TAG-13"],
+                        "fresh": ["TAG-16", "TAG-5", "TAG-13"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-28", "TAG-11", "TAG-20", "TAG-16", "TAG-5", "TAG-13"],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 2,
+                "missing_tags": ["TAG-15", "TAG-12"],
+                "unknown": 6,
+                "unknown_tags": ["TAG-28", "TAG-11", "TAG-20", "TAG-16", "TAG-5", "TAG-13"]
+            },
+            "id": "sequence-4",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-23"],
+                        "payloads": ["TAG-28", "TAG-11", "TAG-20", "TAG-23"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-16", "TAG-5", "TAG-13"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_4_0",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_4_1",
+                        "tag": "TAG-12"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-24"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-24"],
+                        "fresh": ["TAG-28", "TAG-24"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 1,
+                "matched_tags": ["TAG-24"],
+                "missing": 5,
+                "missing_tags": ["TAG-15", "TAG-7", "TAG-11", "TAG-18", "TAG-9"],
+                "unknown": 0,
+                "unknown_tags": []
+            },
+            "id": "sequence-5",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-28", "TAG-28"],
+                        "payloads": ["", "TAG-28", "TAG-28", "TAG-24"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_5_0",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_5_1",
+                        "tag": "TAG-7"
+                    },
+                    {
+                        "item_id": "itm_5_2",
+                        "tag": "TAG-11"
+                    },
+                    {
+                        "item_id": "itm_5_3",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_5_4",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_5_5",
+                        "tag": "TAG-9"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-26", "TAG-16", "TAG-18", "TAG-7", "TAG-21", "TAG-10", "TAG-22"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-26", "TAG-16", "TAG-18"],
+                        "fresh": ["TAG-26", "TAG-24", "TAG-16", "TAG-18"]
+                    },
+                    {
+                        "accepted": ["TAG-7", "TAG-21"],
+                        "fresh": ["TAG-7", "TAG-21"]
+                    },
+                    {
+                        "accepted": ["TAG-10", "TAG-22"],
+                        "fresh": ["TAG-25", "TAG-10", "TAG-22"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 2,
+                "matched_tags": ["TAG-18", "TAG-22"],
+                "missing": 5,
+                "missing_tags": ["TAG-15", "TAG-23", "TAG-25", "TAG-28", "TAG-11"],
+                "unknown": 5,
+                "unknown_tags": ["TAG-26", "TAG-16", "TAG-7", "TAG-21", "TAG-10"]
+            },
+            "id": "sequence-6",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-24"],
+                        "payloads": ["TAG-26", "TAG-24", "TAG-16", "TAG-18"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-7", "TAG-26", "TAG-21"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-25"],
+                        "payloads": ["", "TAG-25", "TAG-10", "TAG-22"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_6_0",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_6_1",
+                        "tag": "TAG-22"
+                    },
+                    {
+                        "item_id": "itm_6_2",
+                        "tag": "TAG-23"
+                    },
+                    {
+                        "item_id": "itm_6_3",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_6_4",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_6_5",
+                        "tag": "TAG-22"
+                    },
+                    {
+                        "item_id": "itm_6_6",
+                        "tag": "TAG-28"
+                    },
+                    {
+                        "item_id": "itm_6_7",
+                        "tag": "TAG-22"
+                    },
+                    {
+                        "item_id": "itm_6_8",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_6_9",
+                        "tag": "TAG-11"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-17", "TAG-19", "TAG-13", "TAG-12"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-17", "TAG-19"],
+                        "fresh": ["TAG-17", "TAG-19"]
+                    },
+                    {
+                        "accepted": ["TAG-13", "TAG-12"],
+                        "fresh": ["TAG-13", "TAG-12"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 1,
+                "matched_tags": ["TAG-17"],
+                "missing": 2,
+                "missing_tags": ["TAG-21", "TAG-6"],
+                "unknown": 3,
+                "unknown_tags": ["TAG-19", "TAG-13", "TAG-12"]
+            },
+            "id": "sequence-7",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-17", "TAG-19", "TAG-17"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-13", "TAG-12"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_7_0",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_7_1",
+                        "tag": "TAG-6"
+                    },
+                    {
+                        "item_id": "itm_7_2",
+                        "tag": "TAG-17"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-16"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-16"],
+                        "fresh": ["TAG-16"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-16"],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 0,
+                "missing_tags": [],
+                "unknown": 1,
+                "unknown_tags": ["TAG-16"]
+            },
+            "id": "sequence-8",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-16", ""]
+                    }
+                ],
+                "group": [],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-2", "TAG-25", "TAG-14", "TAG-9", "TAG-15"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-2", "TAG-25", "TAG-14", "TAG-9", "TAG-15"],
+                        "fresh": ["TAG-2", "TAG-25", "TAG-14", "TAG-9", "TAG-15"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 1,
+                "matched_tags": ["TAG-25"],
+                "missing": 1,
+                "missing_tags": ["TAG-22"],
+                "unknown": 4,
+                "unknown_tags": ["TAG-2", "TAG-14", "TAG-9", "TAG-15"]
+            },
+            "id": "sequence-9",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-2", "TAG-25", "TAG-14", "TAG-9", "TAG-15"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_9_0",
+                        "tag": "TAG-22"
+                    },
+                    {
+                        "item_id": "itm_9_1",
+                        "tag": "TAG-25"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-4", "TAG-3", "TAG-22", "TAG-11", "TAG-28", "TAG-18", "TAG-15"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-4", "TAG-3", "TAG-22"],
+                        "fresh": ["TAG-4", "TAG-26", "TAG-3", "TAG-22"]
+                    },
+                    {
+                        "accepted": ["TAG-11", "TAG-28"],
+                        "fresh": ["TAG-11", "TAG-21", "TAG-28"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-18"],
+                        "fresh": ["TAG-8", "TAG-18"]
+                    },
+                    {
+                        "accepted": ["TAG-15"],
+                        "fresh": ["TAG-15"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 1,
+                "matched_tags": ["TAG-28"],
+                "missing": 1,
+                "missing_tags": ["TAG-6"],
+                "unknown": 6,
+                "unknown_tags": ["TAG-4", "TAG-3", "TAG-22", "TAG-11", "TAG-18", "TAG-15"]
+            },
+            "id": "sequence-10",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-26"],
+                        "payloads": ["TAG-4", "TAG-26", "TAG-3", "TAG-22", "TAG-4"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-21"],
+                        "payloads": ["TAG-3", "TAG-11", "TAG-21", "", "TAG-28"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": [""]
+                    },
+                    {
+                        "anchor_fails": ["TAG-8"],
+                        "payloads": ["TAG-8", "TAG-18"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["", "TAG-15", "TAG-18"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_10_0",
+                        "tag": "TAG-28"
+                    },
+                    {
+                        "item_id": "itm_10_1",
+                        "tag": "TAG-6"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-1"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-1"],
+                        "fresh": ["TAG-1"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 3,
+                "missing_tags": ["TAG-13", "TAG-6", "TAG-17"],
+                "unknown": 1,
+                "unknown_tags": ["TAG-1"]
+            },
+            "id": "sequence-11",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-1"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_11_0",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_11_1",
+                        "tag": "TAG-6"
+                    },
+                    {
+                        "item_id": "itm_11_2",
+                        "tag": "TAG-17"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-25", "TAG-9", "TAG-30", "TAG-1"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-25", "TAG-9", "TAG-30"],
+                        "fresh": ["TAG-25", "TAG-9", "TAG-30"]
+                    },
+                    {
+                        "accepted": ["TAG-1"],
+                        "fresh": ["TAG-1"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 6,
+                "missing_tags": ["TAG-23", "TAG-6", "TAG-11", "TAG-27", "TAG-7", "TAG-10"],
+                "unknown": 4,
+                "unknown_tags": ["TAG-25", "TAG-9", "TAG-30", "TAG-1"]
+            },
+            "id": "sequence-12",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-25", "TAG-9", "TAG-30"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-25", "TAG-1", "TAG-1"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_12_0",
+                        "tag": "TAG-23"
+                    },
+                    {
+                        "item_id": "itm_12_1",
+                        "tag": "TAG-6"
+                    },
+                    {
+                        "item_id": "itm_12_2",
+                        "tag": "TAG-23"
+                    },
+                    {
+                        "item_id": "itm_12_3",
+                        "tag": "TAG-11"
+                    },
+                    {
+                        "item_id": "itm_12_4",
+                        "tag": "TAG-27"
+                    },
+                    {
+                        "item_id": "itm_12_5",
+                        "tag": "TAG-7"
+                    },
+                    {
+                        "item_id": "itm_12_6",
+                        "tag": "TAG-10"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-3",
+                    "TAG-27",
+                    "TAG-24",
+                    "TAG-23",
+                    "TAG-22",
+                    "TAG-26",
+                    "TAG-10",
+                    "TAG-4",
+                    "TAG-30",
+                    "TAG-14",
+                    "TAG-20",
+                    "TAG-17",
+                    "TAG-12",
+                    "TAG-2",
+                    "TAG-11"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-3"],
+                        "fresh": ["TAG-3"]
+                    },
+                    {
+                        "accepted": ["TAG-27", "TAG-24", "TAG-23", "TAG-22"],
+                        "fresh": ["TAG-27", "TAG-24", "TAG-23", "TAG-22"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-26", "TAG-10", "TAG-4", "TAG-30"],
+                        "fresh": ["TAG-26", "TAG-8", "TAG-10", "TAG-4", "TAG-30"]
+                    },
+                    {
+                        "accepted": ["TAG-14", "TAG-20"],
+                        "fresh": ["TAG-14", "TAG-20"]
+                    },
+                    {
+                        "accepted": ["TAG-17", "TAG-12"],
+                        "fresh": ["TAG-17", "TAG-12"]
+                    },
+                    {
+                        "accepted": ["TAG-2", "TAG-11"],
+                        "fresh": ["TAG-2", "TAG-11"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [
+                    "TAG-3",
+                    "TAG-27",
+                    "TAG-24",
+                    "TAG-23",
+                    "TAG-26",
+                    "TAG-10",
+                    "TAG-4",
+                    "TAG-30",
+                    "TAG-14",
+                    "TAG-17",
+                    "TAG-12",
+                    "TAG-2",
+                    "TAG-11"
+                ],
+                "matched": 2,
+                "matched_tags": ["TAG-22", "TAG-20"],
+                "missing": 4,
+                "missing_tags": ["TAG-13", "TAG-25", "TAG-21", "TAG-28"],
+                "unknown": 13,
+                "unknown_tags": [
+                    "TAG-3",
+                    "TAG-27",
+                    "TAG-24",
+                    "TAG-23",
+                    "TAG-26",
+                    "TAG-10",
+                    "TAG-4",
+                    "TAG-30",
+                    "TAG-14",
+                    "TAG-17",
+                    "TAG-12",
+                    "TAG-2",
+                    "TAG-11"
+                ]
+            },
+            "id": "sequence-13",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-3", "TAG-3"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-27", "TAG-24", "TAG-23", "TAG-22", ""]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": ["TAG-8"],
+                        "payloads": ["TAG-26", "TAG-8", "TAG-10", "TAG-4", "TAG-30"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-30", "TAG-14", "TAG-20", "TAG-24"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-10", "TAG-17", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-20"],
+                        "payloads": ["TAG-2", "TAG-11", "TAG-20"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_13_0",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_13_1",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_13_2",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_13_3",
+                        "tag": "TAG-22"
+                    },
+                    {
+                        "item_id": "itm_13_4",
+                        "tag": "TAG-28"
+                    },
+                    {
+                        "item_id": "itm_13_5",
+                        "tag": "TAG-20"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": [],
+                "frames": [
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 1,
+                "missing_tags": ["TAG-6"],
+                "unknown": 0,
+                "unknown_tags": []
+            },
+            "id": "sequence-14",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_14_0",
+                        "tag": "TAG-6"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-24",
+                    "TAG-8",
+                    "TAG-21",
+                    "TAG-10",
+                    "TAG-5",
+                    "TAG-12",
+                    "TAG-7",
+                    "TAG-27",
+                    "TAG-9",
+                    "TAG-4"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-24", "TAG-8", "TAG-21"],
+                        "fresh": ["TAG-24", "TAG-8", "TAG-21"]
+                    },
+                    {
+                        "accepted": ["TAG-10", "TAG-5", "TAG-12"],
+                        "fresh": ["TAG-10", "TAG-16", "TAG-5", "TAG-12"]
+                    },
+                    {
+                        "accepted": ["TAG-7", "TAG-27", "TAG-9"],
+                        "fresh": ["TAG-7", "TAG-27", "TAG-9"]
+                    },
+                    {
+                        "accepted": ["TAG-4"],
+                        "fresh": ["TAG-25", "TAG-4", "TAG-18"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 3,
+                "missing_tags": ["TAG-20", "TAG-3", "TAG-13"],
+                "unknown": 10,
+                "unknown_tags": [
+                    "TAG-24",
+                    "TAG-8",
+                    "TAG-21",
+                    "TAG-10",
+                    "TAG-5",
+                    "TAG-12",
+                    "TAG-7",
+                    "TAG-27",
+                    "TAG-9",
+                    "TAG-4"
+                ]
+            },
+            "id": "sequence-15",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [""],
+                        "payloads": ["", "TAG-24", "TAG-8", "TAG-21", ""]
+                    },
+                    {
+                        "anchor_fails": ["TAG-16"],
+                        "payloads": ["TAG-24", "TAG-10", "TAG-16", "TAG-5", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-7", "TAG-27", "TAG-9"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-25", "TAG-18"],
+                        "payloads": ["TAG-25", "TAG-4", "TAG-18"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["", "TAG-9"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_15_0",
+                        "tag": "TAG-20"
+                    },
+                    {
+                        "item_id": "itm_15_1",
+                        "tag": "TAG-3"
+                    },
+                    {
+                        "item_id": "itm_15_2",
+                        "tag": "TAG-13"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-19",
+                    "TAG-15",
+                    "TAG-1",
+                    "TAG-21",
+                    "TAG-30",
+                    "TAG-22",
+                    "TAG-4",
+                    "TAG-20",
+                    "TAG-13",
+                    "TAG-24",
+                    "TAG-27"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-19", "TAG-15"],
+                        "fresh": ["TAG-19", "TAG-15"]
+                    },
+                    {
+                        "accepted": ["TAG-1"],
+                        "fresh": ["TAG-1"]
+                    },
+                    {
+                        "accepted": ["TAG-21", "TAG-30"],
+                        "fresh": ["TAG-18", "TAG-21", "TAG-30"]
+                    },
+                    {
+                        "accepted": ["TAG-22", "TAG-4", "TAG-20", "TAG-13"],
+                        "fresh": ["TAG-22", "TAG-4", "TAG-20", "TAG-13"]
+                    },
+                    {
+                        "accepted": ["TAG-24", "TAG-27"],
+                        "fresh": ["TAG-24", "TAG-27"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": ["itm_16_2", "itm_16_9"],
+                "items_to_create": [],
+                "matched": 2,
+                "matched_tags": ["TAG-4", "TAG-13"],
+                "missing": 7,
+                "missing_tags": ["TAG-11", "TAG-2", "TAG-6", "TAG-14", "TAG-5", "TAG-10", "TAG-18"],
+                "unknown": 9,
+                "unknown_tags": [
+                    "TAG-19",
+                    "TAG-15",
+                    "TAG-1",
+                    "TAG-21",
+                    "TAG-30",
+                    "TAG-22",
+                    "TAG-20",
+                    "TAG-24",
+                    "TAG-27"
+                ]
+            },
+            "id": "sequence-16",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-19", "TAG-15"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-1"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-18"],
+                        "payloads": ["TAG-18", "TAG-1", "TAG-21", "TAG-30"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-22", "TAG-21", "TAG-4", "TAG-20", "TAG-13"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-22", "TAG-24", "TAG-27"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": [""]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-24"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_16_0",
+                        "tag": "TAG-11"
+                    },
+                    {
+                        "item_id": "itm_16_1",
+                        "tag": "TAG-2"
+                    },
+                    {
+                        "item_id": "itm_16_2",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_16_3",
+                        "tag": "TAG-6"
+                    },
+                    {
+                        "item_id": "itm_16_4",
+                        "tag": "TAG-14"
+                    },
+                    {
+                        "item_id": "itm_16_5",
+                        "tag": "TAG-5"
+                    },
+                    {
+                        "item_id": "itm_16_6",
+                        "tag": "TAG-10"
+                    },
+                    {
+                        "item_id": "itm_16_7",
+                        "tag": "TAG-10"
+                    },
+                    {
+                        "item_id": "itm_16_8",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_16_9",
+                        "tag": "TAG-4"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-11", "TAG-9", "TAG-28", "TAG-10", "TAG-3"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-11", "TAG-9", "TAG-28"],
+                        "fresh": ["TAG-30", "TAG-11", "TAG-9", "TAG-28"]
+                    },
+                    {
+                        "accepted": ["TAG-10", "TAG-3"],
+                        "fresh": ["TAG-10", "TAG-3"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-11", "TAG-28", "TAG-10", "TAG-3"],
+                "matched": 1,
+                "matched_tags": ["TAG-9"],
+                "missing": 6,
+                "missing_tags": ["TAG-30", "TAG-26", "TAG-4", "TAG-1", "TAG-20", "TAG-23"],
+                "unknown": 4,
+                "unknown_tags": ["TAG-11", "TAG-28", "TAG-10", "TAG-3"]
+            },
+            "id": "sequence-17",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-30"],
+                        "payloads": ["TAG-30", "TAG-11", "TAG-9", "TAG-28"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-10", "TAG-3"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_17_0",
+                        "tag": "TAG-30"
+                    },
+                    {
+                        "item_id": "itm_17_1",
+                        "tag": "TAG-26"
+                    },
+                    {
+                        "item_id": "itm_17_2",
+                        "tag": "TAG-26"
+                    },
+                    {
+                        "item_id": "itm_17_3",
+                        "tag": "TAG-9"
+                    },
+                    {
+                        "item_id": "itm_17_4",
+                        "tag": "TAG-4"
+                    },
+                    {
+                        "item_id": "itm_17_5",
+                        "tag": "TAG-1"
+                    },
+                    {
+                        "item_id": "itm_17_6",
+                        "tag": "TAG-20"
+                    },
+                    {
+                        "item_id": "itm_17_7",
+                        "tag": "TAG-23"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-7",
+                    "TAG-9",
+                    "TAG-27",
+                    "TAG-30",
+                    "TAG-22",
+                    "TAG-23",
+                    "TAG-4",
+                    "TAG-6",
+                    "TAG-10",
+                    "TAG-28",
+                    "TAG-26",
+                    "TAG-8",
+                    "TAG-2",
+                    "TAG-14",
+                    "TAG-13",
+                    "TAG-17",
+                    "TAG-11",
+                    "TAG-3"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-7"],
+                        "fresh": ["TAG-7"]
+                    },
+                    {
+                        "accepted": ["TAG-9", "TAG-27"],
+                        "fresh": ["TAG-9", "TAG-27"]
+                    },
+                    {
+                        "accepted": ["TAG-30", "TAG-22", "TAG-23"],
+                        "fresh": ["TAG-30", "TAG-22", "TAG-23"]
+                    },
+                    {
+                        "accepted": ["TAG-4", "TAG-6", "TAG-10", "TAG-28"],
+                        "fresh": ["TAG-4", "TAG-6", "TAG-10", "TAG-28"]
+                    },
+                    {
+                        "accepted": ["TAG-26", "TAG-8", "TAG-2"],
+                        "fresh": ["TAG-26", "TAG-8", "TAG-2"]
+                    },
+                    {
+                        "accepted": ["TAG-14", "TAG-13", "TAG-17"],
+                        "fresh": ["TAG-14", "TAG-13", "TAG-17"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-11"],
+                        "fresh": ["TAG-11"]
+                    },
+                    {
+                        "accepted": ["TAG-3"],
+                        "fresh": ["TAG-3"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 5,
+                "matched_tags": ["TAG-9", "TAG-30", "TAG-28", "TAG-17", "TAG-11"],
+                "missing": 1,
+                "missing_tags": ["TAG-16"],
+                "unknown": 13,
+                "unknown_tags": [
+                    "TAG-7",
+                    "TAG-27",
+                    "TAG-22",
+                    "TAG-23",
+                    "TAG-4",
+                    "TAG-6",
+                    "TAG-10",
+                    "TAG-26",
+                    "TAG-8",
+                    "TAG-2",
+                    "TAG-14",
+                    "TAG-13",
+                    "TAG-3"
+                ]
+            },
+            "id": "sequence-18",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["", "TAG-7"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-9", "", "TAG-27", ""]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-30", "TAG-22", "TAG-23"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-4", "TAG-6", "TAG-10", "TAG-30", "TAG-28"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-26", "TAG-8", "TAG-2"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-14", "TAG-13", "TAG-17", "", "TAG-28"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-13"],
+                        "payloads": ["TAG-27", "TAG-13", "", ""]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-22", "TAG-26", "TAG-6"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-2", "TAG-4", "TAG-11", "TAG-26", "TAG-8"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-3"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_18_0",
+                        "tag": "TAG-9"
+                    },
+                    {
+                        "item_id": "itm_18_1",
+                        "tag": "TAG-17"
+                    },
+                    {
+                        "item_id": "itm_18_2",
+                        "tag": "TAG-11"
+                    },
+                    {
+                        "item_id": "itm_18_3",
+                        "tag": "TAG-9"
+                    },
+                    {
+                        "item_id": "itm_18_4",
+                        "tag": "TAG-28"
+                    },
+                    {
+                        "item_id": "itm_18_5",
+                        "tag": "TAG-9"
+                    },
+                    {
+                        "item_id": "itm_18_6",
+                        "tag": "TAG-30"
+                    },
+                    {
+                        "item_id": "itm_18_7",
+                        "tag": "TAG-16"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-28",
+                    "TAG-9",
+                    "TAG-1",
+                    "TAG-15",
+                    "TAG-7",
+                    "TAG-16",
+                    "TAG-30",
+                    "TAG-4",
+                    "TAG-23",
+                    "TAG-19",
+                    "TAG-26"
+                ],
+                "frames": [
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-28"],
+                        "fresh": ["TAG-28"]
+                    },
+                    {
+                        "accepted": ["TAG-9"],
+                        "fresh": ["TAG-9"]
+                    },
+                    {
+                        "accepted": ["TAG-1"],
+                        "fresh": ["TAG-1"]
+                    },
+                    {
+                        "accepted": ["TAG-15", "TAG-7", "TAG-16", "TAG-30", "TAG-4"],
+                        "fresh": ["TAG-15", "TAG-7", "TAG-16", "TAG-30", "TAG-4"]
+                    },
+                    {
+                        "accepted": ["TAG-23", "TAG-19", "TAG-26"],
+                        "fresh": ["TAG-13", "TAG-23", "TAG-19", "TAG-26"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 3,
+                "missing_tags": ["TAG-13", "TAG-12", "TAG-17"],
+                "unknown": 11,
+                "unknown_tags": [
+                    "TAG-28",
+                    "TAG-9",
+                    "TAG-1",
+                    "TAG-15",
+                    "TAG-7",
+                    "TAG-16",
+                    "TAG-30",
+                    "TAG-4",
+                    "TAG-23",
+                    "TAG-19",
+                    "TAG-26"
+                ]
+            },
+            "id": "sequence-19",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-28"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-9"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-1"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-15", "TAG-7", "TAG-16", "TAG-30", "TAG-4"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-13"],
+                        "payloads": ["TAG-13", "TAG-23", "TAG-19", "TAG-26"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_19_0",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_19_1",
+                        "tag": "TAG-12"
+                    },
+                    {
+                        "item_id": "itm_19_2",
+                        "tag": "TAG-17"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-3", "TAG-6", "TAG-9", "TAG-15", "TAG-19", "TAG-23"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-3"],
+                        "fresh": ["TAG-3"]
+                    },
+                    {
+                        "accepted": ["TAG-6", "TAG-9", "TAG-15"],
+                        "fresh": ["TAG-6", "TAG-9", "TAG-15"]
+                    },
+                    {
+                        "accepted": ["TAG-19", "TAG-23"],
+                        "fresh": ["TAG-19", "TAG-23"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 1,
+                "matched_tags": ["TAG-15"],
+                "missing": 4,
+                "missing_tags": ["TAG-24", "TAG-22", "TAG-25", "TAG-16"],
+                "unknown": 5,
+                "unknown_tags": ["TAG-3", "TAG-6", "TAG-9", "TAG-19", "TAG-23"]
+            },
+            "id": "sequence-20",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-3"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-6", "TAG-9", "TAG-15"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-19", "TAG-23"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": [""]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_20_0",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_20_1",
+                        "tag": "TAG-22"
+                    },
+                    {
+                        "item_id": "itm_20_2",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_20_3",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_20_4",
+                        "tag": "TAG-16"
+                    },
+                    {
+                        "item_id": "itm_20_5",
+                        "tag": "TAG-16"
+                    },
+                    {
+                        "item_id": "itm_20_6",
+                        "tag": "TAG-16"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-27", "TAG-11", "TAG-30", "TAG-19", "TAG-7", "TAG-3", "TAG-4"],
+                "frames": [
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-27", "TAG-11", "TAG-30", "TAG-19"],
+                        "fresh": ["TAG-27", "TAG-11", "TAG-30", "TAG-19"]
+                    },
+                    {
+                        "accepted": ["TAG-7"],
+                        "fresh": ["TAG-7"]
+                    },
+                    {
+                        "accepted": ["TAG-3", "TAG-4"],
+                        "fresh": ["TAG-3", "TAG-4"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 5,
+                "missing_tags": ["TAG-15", "TAG-6", "TAG-23", "TAG-29", "TAG-8"],
+                "unknown": 7,
+                "unknown_tags": ["TAG-27", "TAG-11", "TAG-30", "TAG-19", "TAG-7", "TAG-3", "TAG-4"]
+            },
+            "id": "sequence-21",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-27", "TAG-11", "TAG-30", "TAG-19"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-7"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-3", "TAG-4"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_21_0",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_21_1",
+                        "tag": "TAG-6"
+                    },
+                    {
+                        "item_id": "itm_21_2",
+                        "tag": "TAG-23"
+                    },
+                    {
+                        "item_id": "itm_21_3",
+                        "tag": "TAG-29"
+                    },
+                    {
+                        "item_id": "itm_21_4",
+                        "tag": "TAG-8"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-26", "TAG-16", "TAG-20", "TAG-8", "TAG-28", "TAG-30"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-26", "TAG-16", "TAG-20"],
+                        "fresh": ["TAG-26", "TAG-16", "TAG-20"]
+                    },
+                    {
+                        "accepted": ["TAG-8", "TAG-28"],
+                        "fresh": ["TAG-8", "TAG-28"]
+                    },
+                    {
+                        "accepted": ["TAG-30"],
+                        "fresh": ["TAG-17", "TAG-30"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-26", "TAG-16", "TAG-20", "TAG-8", "TAG-28", "TAG-30"],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 3,
+                "missing_tags": ["TAG-13", "TAG-24", "TAG-6"],
+                "unknown": 6,
+                "unknown_tags": ["TAG-26", "TAG-16", "TAG-20", "TAG-8", "TAG-28", "TAG-30"]
+            },
+            "id": "sequence-22",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-26", "TAG-16", "TAG-20"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-8", "TAG-28"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-17"],
+                        "payloads": ["TAG-17", "TAG-30", "TAG-17"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_22_0",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_22_1",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_22_2",
+                        "tag": "TAG-6"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-3"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-3"],
+                        "fresh": ["TAG-14", "TAG-3"]
+                    }
+                ],
+                "item_ids_to_remove": ["itm_23_2"],
+                "items_to_create": [],
+                "matched": 1,
+                "matched_tags": ["TAG-3"],
+                "missing": 8,
+                "missing_tags": [
+                    "TAG-13",
+                    "TAG-26",
+                    "TAG-24",
+                    "TAG-11",
+                    "TAG-25",
+                    "TAG-15",
+                    "TAG-21",
+                    "TAG-14"
+                ],
+                "unknown": 0,
+                "unknown_tags": []
+            },
+            "id": "sequence-23",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-14"],
+                        "payloads": ["TAG-14", "TAG-3", ""]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_23_0",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_23_1",
+                        "tag": "TAG-26"
+                    },
+                    {
+                        "item_id": "itm_23_2",
+                        "tag": "TAG-3"
+                    },
+                    {
+                        "item_id": "itm_23_3",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_23_4",
+                        "tag": "TAG-11"
+                    },
+                    {
+                        "item_id": "itm_23_5",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_23_6",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_23_7",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_23_8",
+                        "tag": "TAG-14"
+                    },
+                    {
+                        "item_id": "itm_23_9",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_23_10",
+                        "tag": "TAG-11"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-10",
+                    "TAG-8",
+                    "TAG-11",
+                    "TAG-23",
+                    "TAG-20",
+                    "TAG-12",
+                    "TAG-6",
+                    "TAG-15",
+                    "TAG-17",
+                    "TAG-25",
+                    "TAG-5",
+                    "TAG-24",
+                    "TAG-1",
+                    "TAG-7",
+                    "TAG-28"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-10"],
+                        "fresh": ["TAG-10"]
+                    },
+                    {
+                        "accepted": ["TAG-8", "TAG-11", "TAG-23", "TAG-20"],
+                        "fresh": ["TAG-8", "TAG-11", "TAG-23", "TAG-20"]
+                    },
+                    {
+                        "accepted": ["TAG-12"],
+                        "fresh": ["TAG-12"]
+                    },
+                    {
+                        "accepted": ["TAG-6", "TAG-15", "TAG-17"],
+                        "fresh": ["TAG-21", "TAG-6", "TAG-15", "TAG-17", "TAG-4"]
+                    },
+                    {
+                        "accepted": ["TAG-25", "TAG-5", "TAG-24", "TAG-1"],
+                        "fresh": ["TAG-25", "TAG-5", "TAG-24", "TAG-1"]
+                    },
+                    {
+                        "accepted": ["TAG-7"],
+                        "fresh": ["TAG-22", "TAG-7"]
+                    },
+                    {
+                        "accepted": ["TAG-28"],
+                        "fresh": ["TAG-28"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": ["TAG-18", "TAG-16"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [
+                    "TAG-10",
+                    "TAG-8",
+                    "TAG-11",
+                    "TAG-20",
+                    "TAG-12",
+                    "TAG-6",
+                    "TAG-17",
+                    "TAG-25",
+                    "TAG-5",
+                    "TAG-24",
+                    "TAG-1",
+                    "TAG-28"
+                ],
+                "matched": 3,
+                "matched_tags": ["TAG-23", "TAG-15", "TAG-7"],
+                "missing": 4,
+                "missing_tags": ["TAG-21", "TAG-22", "TAG-19", "TAG-18"],
+                "unknown": 12,
+                "unknown_tags": [
+                    "TAG-10",
+                    "TAG-8",
+                    "TAG-11",
+                    "TAG-20",
+                    "TAG-12",
+                    "TAG-6",
+                    "TAG-17",
+                    "TAG-25",
+                    "TAG-5",
+                    "TAG-24",
+                    "TAG-1",
+                    "TAG-28"
+                ]
+            },
+            "id": "sequence-24",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-10"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-8", "TAG-11", "TAG-23", "TAG-20"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-12"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-21", "TAG-4"],
+                        "payloads": ["TAG-21", "TAG-6", "TAG-15", "TAG-17", "TAG-4"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-25", "TAG-5", "TAG-24", "TAG-1", "TAG-15"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-22"],
+                        "payloads": ["TAG-22", "TAG-11", "TAG-11", "TAG-7", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-17"],
+                        "payloads": ["TAG-10", "TAG-17", "TAG-28"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-15"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-18", "TAG-16"],
+                        "payloads": ["TAG-18", "TAG-16"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-23"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_24_0",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_24_1",
+                        "tag": "TAG-22"
+                    },
+                    {
+                        "item_id": "itm_24_2",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_24_3",
+                        "tag": "TAG-23"
+                    },
+                    {
+                        "item_id": "itm_24_4",
+                        "tag": "TAG-19"
+                    },
+                    {
+                        "item_id": "itm_24_5",
+                        "tag": "TAG-7"
+                    },
+                    {
+                        "item_id": "itm_24_6",
+                        "tag": "TAG-18"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-16", "TAG-14", "TAG-8", "TAG-5", "TAG-11"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-16", "TAG-14", "TAG-8"],
+                        "fresh": ["TAG-16", "TAG-14", "TAG-8"]
+                    },
+                    {
+                        "accepted": ["TAG-5", "TAG-11"],
+                        "fresh": ["TAG-5", "TAG-11"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 1,
+                "matched_tags": ["TAG-8"],
+                "missing": 7,
+                "missing_tags": ["TAG-24", "TAG-26", "TAG-25", "TAG-18", "TAG-15", "TAG-10", "TAG-30"],
+                "unknown": 4,
+                "unknown_tags": ["TAG-16", "TAG-14", "TAG-5", "TAG-11"]
+            },
+            "id": "sequence-25",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-16", "TAG-14", "TAG-14", "TAG-16", "TAG-8"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-5", "TAG-11"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_25_0",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_25_1",
+                        "tag": "TAG-26"
+                    },
+                    {
+                        "item_id": "itm_25_2",
+                        "tag": "TAG-8"
+                    },
+                    {
+                        "item_id": "itm_25_3",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_25_4",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_25_5",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_25_6",
+                        "tag": "TAG-10"
+                    },
+                    {
+                        "item_id": "itm_25_7",
+                        "tag": "TAG-30"
+                    },
+                    {
+                        "item_id": "itm_25_8",
+                        "tag": "TAG-30"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-21", "TAG-3"],
+                "frames": [
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-21", "TAG-3"],
+                        "fresh": ["TAG-24", "TAG-21", "TAG-3"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": ["TAG-18", "TAG-5"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 2,
+                "missing_tags": ["TAG-7", "TAG-29"],
+                "unknown": 2,
+                "unknown_tags": ["TAG-21", "TAG-3"]
+            },
+            "id": "sequence-26",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": ["TAG-24"],
+                        "payloads": ["TAG-24", "TAG-21", "TAG-3", "TAG-3", "TAG-3"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": ["TAG-18", "TAG-5"],
+                        "payloads": ["TAG-18", "TAG-18", "TAG-18", "TAG-3", "TAG-5"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_26_0",
+                        "tag": "TAG-7"
+                    },
+                    {
+                        "item_id": "itm_26_1",
+                        "tag": "TAG-29"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-12",
+                    "TAG-22",
+                    "TAG-1",
+                    "TAG-10",
+                    "TAG-24",
+                    "TAG-21",
+                    "TAG-25",
+                    "TAG-8",
+                    "TAG-18",
+                    "TAG-29"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-12"],
+                        "fresh": ["TAG-3", "TAG-12"]
+                    },
+                    {
+                        "accepted": ["TAG-22"],
+                        "fresh": ["TAG-22"]
+                    },
+                    {
+                        "accepted": ["TAG-1", "TAG-10", "TAG-24"],
+                        "fresh": ["TAG-1", "TAG-10", "TAG-24"]
+                    },
+                    {
+                        "accepted": ["TAG-21", "TAG-25", "TAG-8", "TAG-18"],
+                        "fresh": ["TAG-21", "TAG-25", "TAG-8", "TAG-18"]
+                    },
+                    {
+                        "accepted": ["TAG-29"],
+                        "fresh": ["TAG-29"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 2,
+                "matched_tags": ["TAG-24", "TAG-8"],
+                "missing": 9,
+                "missing_tags": [
+                    "TAG-4",
+                    "TAG-30",
+                    "TAG-14",
+                    "TAG-16",
+                    "TAG-6",
+                    "TAG-20",
+                    "TAG-13",
+                    "TAG-19",
+                    "TAG-2"
+                ],
+                "unknown": 8,
+                "unknown_tags": [
+                    "TAG-12",
+                    "TAG-22",
+                    "TAG-1",
+                    "TAG-10",
+                    "TAG-21",
+                    "TAG-25",
+                    "TAG-18",
+                    "TAG-29"
+                ]
+            },
+            "id": "sequence-27",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-3"],
+                        "payloads": ["TAG-3", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-22"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-1", "TAG-10", "TAG-24"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-21", "TAG-25", "TAG-8", "TAG-18", "TAG-21"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-29", "TAG-22"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-1"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_27_0",
+                        "tag": "TAG-4"
+                    },
+                    {
+                        "item_id": "itm_27_1",
+                        "tag": "TAG-30"
+                    },
+                    {
+                        "item_id": "itm_27_2",
+                        "tag": "TAG-14"
+                    },
+                    {
+                        "item_id": "itm_27_3",
+                        "tag": "TAG-8"
+                    },
+                    {
+                        "item_id": "itm_27_4",
+                        "tag": "TAG-16"
+                    },
+                    {
+                        "item_id": "itm_27_5",
+                        "tag": "TAG-6"
+                    },
+                    {
+                        "item_id": "itm_27_6",
+                        "tag": "TAG-20"
+                    },
+                    {
+                        "item_id": "itm_27_7",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_27_8",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_27_9",
+                        "tag": "TAG-19"
+                    },
+                    {
+                        "item_id": "itm_27_10",
+                        "tag": "TAG-2"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-6"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-6"],
+                        "fresh": ["TAG-15", "TAG-6"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-6"],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 3,
+                "missing_tags": ["TAG-11", "TAG-18", "TAG-20"],
+                "unknown": 1,
+                "unknown_tags": ["TAG-6"]
+            },
+            "id": "sequence-28",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-15"],
+                        "payloads": ["TAG-15", "TAG-6"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_28_0",
+                        "tag": "TAG-11"
+                    },
+                    {
+                        "item_id": "itm_28_1",
+                        "tag": "TAG-11"
+                    },
+                    {
+                        "item_id": "itm_28_2",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_28_3",
+                        "tag": "TAG-20"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-4",
+                    "TAG-5",
+                    "TAG-17",
+                    "TAG-27",
+                    "TAG-24",
+                    "TAG-3",
+                    "TAG-18",
+                    "TAG-19",
+                    "TAG-25",
+                    "TAG-7",
+                    "TAG-26"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-4", "TAG-5", "TAG-17", "TAG-27"],
+                        "fresh": ["TAG-4", "TAG-30", "TAG-5", "TAG-17", "TAG-27"]
+                    },
+                    {
+                        "accepted": ["TAG-24"],
+                        "fresh": ["TAG-24"]
+                    },
+                    {
+                        "accepted": ["TAG-3"],
+                        "fresh": ["TAG-3"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-18", "TAG-19", "TAG-25", "TAG-7"],
+                        "fresh": ["TAG-18", "TAG-19", "TAG-25", "TAG-7"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": ["TAG-15"]
+                    },
+                    {
+                        "accepted": ["TAG-26"],
+                        "fresh": ["TAG-26"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-4", "TAG-17", "TAG-27", "TAG-3", "TAG-19", "TAG-25", "TAG-7"],
+                "matched": 4,
+                "matched_tags": ["TAG-5", "TAG-24", "TAG-18", "TAG-26"],
+                "missing": 4,
+                "missing_tags": ["TAG-13", "TAG-22", "TAG-16", "TAG-21"],
+                "unknown": 7,
+                "unknown_tags": ["TAG-4", "TAG-17", "TAG-27", "TAG-3", "TAG-19", "TAG-25", "TAG-7"]
+            },
+            "id": "sequence-29",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-30"],
+                        "payloads": ["TAG-4", "TAG-30", "TAG-5", "TAG-17", "TAG-27"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-24"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-3", "TAG-17"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-27"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-18", "TAG-19", "", "TAG-25", "TAG-7"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-25"],
+                        "payloads": ["TAG-25", "TAG-18"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-17", "TAG-15"],
+                        "payloads": ["TAG-17", "TAG-15"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-26"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_29_0",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_29_1",
+                        "tag": "TAG-22"
+                    },
+                    {
+                        "item_id": "itm_29_2",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_29_3",
+                        "tag": "TAG-26"
+                    },
+                    {
+                        "item_id": "itm_29_4",
+                        "tag": "TAG-5"
+                    },
+                    {
+                        "item_id": "itm_29_5",
+                        "tag": "TAG-16"
+                    },
+                    {
+                        "item_id": "itm_29_6",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_29_7",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_29_8",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_29_9",
+                        "tag": "TAG-26"
+                    },
+                    {
+                        "item_id": "itm_29_10",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_29_11",
+                        "tag": "TAG-13"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-10", "TAG-17", "TAG-12", "TAG-9", "TAG-20", "TAG-1"],
+                "frames": [
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-10", "TAG-17", "TAG-12"],
+                        "fresh": ["TAG-10", "TAG-17", "TAG-12"]
+                    },
+                    {
+                        "accepted": ["TAG-9", "TAG-20"],
+                        "fresh": ["TAG-9", "TAG-20"]
+                    },
+                    {
+                        "accepted": ["TAG-1"],
+                        "fresh": ["TAG-1"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-10", "TAG-17", "TAG-12", "TAG-9", "TAG-20", "TAG-1"],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 1,
+                "missing_tags": ["TAG-21"],
+                "unknown": 6,
+                "unknown_tags": ["TAG-10", "TAG-17", "TAG-12", "TAG-9", "TAG-20", "TAG-1"]
+            },
+            "id": "sequence-30",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": [""]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-10", "TAG-17", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-9", "TAG-20"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-1"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_30_0",
+                        "tag": "TAG-21"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-2",
+                    "TAG-28",
+                    "TAG-6",
+                    "TAG-8",
+                    "TAG-17",
+                    "TAG-7",
+                    "TAG-24",
+                    "TAG-11",
+                    "TAG-14",
+                    "TAG-5",
+                    "TAG-18"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-2", "TAG-28", "TAG-6"],
+                        "fresh": ["TAG-2", "TAG-28", "TAG-6"]
+                    },
+                    {
+                        "accepted": ["TAG-8"],
+                        "fresh": ["TAG-8"]
+                    },
+                    {
+                        "accepted": ["TAG-17", "TAG-7"],
+                        "fresh": ["TAG-17", "TAG-7"]
+                    },
+                    {
+                        "accepted": ["TAG-24", "TAG-11"],
+                        "fresh": ["TAG-24", "TAG-11"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-14", "TAG-5", "TAG-18"],
+                        "fresh": ["TAG-14", "TAG-5", "TAG-18"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [
+                    "TAG-2",
+                    "TAG-28",
+                    "TAG-6",
+                    "TAG-8",
+                    "TAG-17",
+                    "TAG-7",
+                    "TAG-24",
+                    "TAG-11",
+                    "TAG-14",
+                    "TAG-18"
+                ],
+                "matched": 1,
+                "matched_tags": ["TAG-5"],
+                "missing": 4,
+                "missing_tags": ["TAG-13", "TAG-4", "TAG-1", "TAG-30"],
+                "unknown": 10,
+                "unknown_tags": [
+                    "TAG-2",
+                    "TAG-28",
+                    "TAG-6",
+                    "TAG-8",
+                    "TAG-17",
+                    "TAG-7",
+                    "TAG-24",
+                    "TAG-11",
+                    "TAG-14",
+                    "TAG-18"
+                ]
+            },
+            "id": "sequence-31",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-2", "TAG-28", "TAG-6"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-8", "TAG-8"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-17", "TAG-17", "TAG-7"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-24", "TAG-11", "", "TAG-11", "TAG-11"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-14", "TAG-14", "TAG-5", "TAG-18"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_31_0",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_31_1",
+                        "tag": "TAG-4"
+                    },
+                    {
+                        "item_id": "itm_31_2",
+                        "tag": "TAG-1"
+                    },
+                    {
+                        "item_id": "itm_31_3",
+                        "tag": "TAG-30"
+                    },
+                    {
+                        "item_id": "itm_31_4",
+                        "tag": "TAG-5"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-2", "TAG-25", "TAG-9", "TAG-15", "TAG-19"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-25", "TAG-9"],
+                        "fresh": ["TAG-2", "TAG-25", "TAG-9"]
+                    },
+                    {
+                        "accepted": ["TAG-15", "TAG-19", "TAG-2"],
+                        "fresh": ["TAG-15", "TAG-19", "TAG-2"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 3,
+                "missing_tags": ["TAG-21", "TAG-4", "TAG-16"],
+                "unknown": 5,
+                "unknown_tags": ["TAG-2", "TAG-25", "TAG-9", "TAG-15", "TAG-19"]
+            },
+            "id": "sequence-32",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-2"],
+                        "payloads": ["TAG-2", "TAG-25", "TAG-9"]
+                    },
+                    {
+                        "anchor_fails": [""],
+                        "payloads": ["TAG-15", "TAG-19", "", "TAG-2"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_32_0",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_32_1",
+                        "tag": "TAG-4"
+                    },
+                    {
+                        "item_id": "itm_32_2",
+                        "tag": "TAG-16"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-1", "TAG-15", "TAG-6", "TAG-8", "TAG-21", "TAG-4", "TAG-9"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-1", "TAG-15"],
+                        "fresh": ["TAG-11", "TAG-1", "TAG-15", "TAG-22"]
+                    },
+                    {
+                        "accepted": ["TAG-6", "TAG-8"],
+                        "fresh": ["TAG-17", "TAG-6", "TAG-8"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": ["TAG-14"]
+                    },
+                    {
+                        "accepted": ["TAG-21"],
+                        "fresh": ["TAG-21"]
+                    },
+                    {
+                        "accepted": ["TAG-4", "TAG-9"],
+                        "fresh": ["TAG-4", "TAG-9", "TAG-12"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 0,
+                "missing_tags": [],
+                "unknown": 7,
+                "unknown_tags": ["TAG-1", "TAG-15", "TAG-6", "TAG-8", "TAG-21", "TAG-4", "TAG-9"]
+            },
+            "id": "sequence-33",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-11", "TAG-22"],
+                        "payloads": ["TAG-11", "TAG-1", "TAG-15", "TAG-22"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-17"],
+                        "payloads": ["", "TAG-17", "TAG-6", "TAG-8"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-14"],
+                        "payloads": ["TAG-14", ""]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-21"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-12"],
+                        "payloads": ["TAG-4", "", "TAG-9", "TAG-1", "TAG-12"]
+                    }
+                ],
+                "group": [],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-14",
+                    "TAG-6",
+                    "TAG-12",
+                    "TAG-18",
+                    "TAG-28",
+                    "TAG-3",
+                    "TAG-2",
+                    "TAG-1",
+                    "TAG-27",
+                    "TAG-21",
+                    "TAG-24",
+                    "TAG-8",
+                    "TAG-16",
+                    "TAG-26"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-14", "TAG-6", "TAG-12", "TAG-18", "TAG-28"],
+                        "fresh": ["TAG-14", "TAG-6", "TAG-12", "TAG-18", "TAG-28"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-3", "TAG-2"],
+                        "fresh": ["TAG-3", "TAG-2"]
+                    },
+                    {
+                        "accepted": ["TAG-1", "TAG-27"],
+                        "fresh": ["TAG-1", "TAG-27"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": ["TAG-10"]
+                    },
+                    {
+                        "accepted": ["TAG-21", "TAG-24", "TAG-8", "TAG-16", "TAG-26"],
+                        "fresh": ["TAG-21", "TAG-24", "TAG-8", "TAG-16", "TAG-26"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 0,
+                "missing_tags": [],
+                "unknown": 14,
+                "unknown_tags": [
+                    "TAG-14",
+                    "TAG-6",
+                    "TAG-12",
+                    "TAG-18",
+                    "TAG-28",
+                    "TAG-3",
+                    "TAG-2",
+                    "TAG-1",
+                    "TAG-27",
+                    "TAG-21",
+                    "TAG-24",
+                    "TAG-8",
+                    "TAG-16",
+                    "TAG-26"
+                ]
+            },
+            "id": "sequence-34",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-14", "TAG-6", "TAG-12", "TAG-18", "TAG-28"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-3", "TAG-2"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["", "TAG-14", "TAG-1", "", "TAG-27"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-10"],
+                        "payloads": ["TAG-10", "TAG-2", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-21", "TAG-24", "TAG-8", "TAG-16", "TAG-26"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    }
+                ],
+                "group": [],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-21",
+                    "TAG-10",
+                    "TAG-9",
+                    "TAG-18",
+                    "TAG-24",
+                    "TAG-5",
+                    "TAG-13",
+                    "TAG-20",
+                    "TAG-25",
+                    "TAG-3",
+                    "TAG-19",
+                    "TAG-6",
+                    "TAG-15",
+                    "TAG-16",
+                    "TAG-12",
+                    "TAG-22",
+                    "TAG-27",
+                    "TAG-11"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-21", "TAG-10", "TAG-9", "TAG-18", "TAG-24"],
+                        "fresh": ["TAG-21", "TAG-10", "TAG-9", "TAG-18", "TAG-24"]
+                    },
+                    {
+                        "accepted": ["TAG-5"],
+                        "fresh": ["TAG-5"]
+                    },
+                    {
+                        "accepted": ["TAG-13", "TAG-20"],
+                        "fresh": ["TAG-13", "TAG-20"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": ["TAG-4", "TAG-25"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-25", "TAG-3", "TAG-19", "TAG-6"],
+                        "fresh": ["TAG-25", "TAG-3", "TAG-19", "TAG-6"]
+                    },
+                    {
+                        "accepted": ["TAG-15"],
+                        "fresh": ["TAG-15"]
+                    },
+                    {
+                        "accepted": ["TAG-16"],
+                        "fresh": ["TAG-16"]
+                    },
+                    {
+                        "accepted": ["TAG-12", "TAG-22", "TAG-27", "TAG-11"],
+                        "fresh": ["TAG-12", "TAG-22", "TAG-27", "TAG-11"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 4,
+                "matched_tags": ["TAG-20", "TAG-25", "TAG-6", "TAG-22"],
+                "missing": 3,
+                "missing_tags": ["TAG-1", "TAG-4", "TAG-23"],
+                "unknown": 14,
+                "unknown_tags": [
+                    "TAG-21",
+                    "TAG-10",
+                    "TAG-9",
+                    "TAG-18",
+                    "TAG-24",
+                    "TAG-5",
+                    "TAG-13",
+                    "TAG-3",
+                    "TAG-19",
+                    "TAG-15",
+                    "TAG-16",
+                    "TAG-12",
+                    "TAG-27",
+                    "TAG-11"
+                ]
+            },
+            "id": "sequence-35",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-21", "TAG-10", "TAG-9", "TAG-18", "TAG-24"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-5"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-13", "TAG-20"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-4", "TAG-25"],
+                        "payloads": ["TAG-18", "TAG-4", "TAG-25"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-25", "TAG-3", "TAG-19", "TAG-6"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-15", "TAG-24", "TAG-18"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-6", "TAG-18", "TAG-16"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-12", "TAG-22", "TAG-27", "TAG-11"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_35_0",
+                        "tag": "TAG-1"
+                    },
+                    {
+                        "item_id": "itm_35_1",
+                        "tag": "TAG-20"
+                    },
+                    {
+                        "item_id": "itm_35_2",
+                        "tag": "TAG-6"
+                    },
+                    {
+                        "item_id": "itm_35_3",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_35_4",
+                        "tag": "TAG-4"
+                    },
+                    {
+                        "item_id": "itm_35_5",
+                        "tag": "TAG-23"
+                    },
+                    {
+                        "item_id": "itm_35_6",
+                        "tag": "TAG-22"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-25", "TAG-9", "TAG-16", "TAG-22", "TAG-10", "TAG-17", "TAG-18", "TAG-21"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-25", "TAG-9", "TAG-16"],
+                        "fresh": ["TAG-25", "TAG-9", "TAG-16"]
+                    },
+                    {
+                        "accepted": ["TAG-22", "TAG-10"],
+                        "fresh": ["TAG-19", "TAG-22", "TAG-10", "TAG-7"]
+                    },
+                    {
+                        "accepted": ["TAG-17"],
+                        "fresh": ["TAG-17"]
+                    },
+                    {
+                        "accepted": ["TAG-18", "TAG-21"],
+                        "fresh": ["TAG-24", "TAG-18", "TAG-21"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-25", "TAG-22", "TAG-17", "TAG-18", "TAG-21"],
+                "matched": 3,
+                "matched_tags": ["TAG-9", "TAG-16", "TAG-10"],
+                "missing": 5,
+                "missing_tags": ["TAG-4", "TAG-13", "TAG-11", "TAG-14", "TAG-8"],
+                "unknown": 5,
+                "unknown_tags": ["TAG-25", "TAG-22", "TAG-17", "TAG-18", "TAG-21"]
+            },
+            "id": "sequence-36",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-25", "TAG-9", "TAG-16"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-19", "TAG-7"],
+                        "payloads": ["TAG-9", "TAG-19", "TAG-22", "TAG-10", "TAG-7"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-17"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-24"],
+                        "payloads": ["TAG-24", "TAG-17", "TAG-18", "TAG-21"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_36_0",
+                        "tag": "TAG-9"
+                    },
+                    {
+                        "item_id": "itm_36_1",
+                        "tag": "TAG-4"
+                    },
+                    {
+                        "item_id": "itm_36_2",
+                        "tag": "TAG-10"
+                    },
+                    {
+                        "item_id": "itm_36_3",
+                        "tag": "TAG-10"
+                    },
+                    {
+                        "item_id": "itm_36_4",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_36_5",
+                        "tag": "TAG-11"
+                    },
+                    {
+                        "item_id": "itm_36_6",
+                        "tag": "TAG-16"
+                    },
+                    {
+                        "item_id": "itm_36_7",
+                        "tag": "TAG-14"
+                    },
+                    {
+                        "item_id": "itm_36_8",
+                        "tag": "TAG-14"
+                    },
+                    {
+                        "item_id": "itm_36_9",
+                        "tag": "TAG-8"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-14", "TAG-4", "TAG-16", "TAG-18", "TAG-20", "TAG-7"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-14", "TAG-4", "TAG-16"],
+                        "fresh": ["TAG-14", "TAG-3", "TAG-4", "TAG-16"]
+                    },
+                    {
+                        "accepted": ["TAG-18", "TAG-20"],
+                        "fresh": ["TAG-18", "TAG-20"]
+                    },
+                    {
+                        "accepted": ["TAG-7"],
+                        "fresh": ["TAG-7"]
+                    }
+                ],
+                "item_ids_to_remove": ["itm_37_5"],
+                "items_to_create": [],
+                "matched": 1,
+                "matched_tags": ["TAG-18"],
+                "missing": 7,
+                "missing_tags": ["TAG-25", "TAG-26", "TAG-29", "TAG-5", "TAG-1", "TAG-3", "TAG-13"],
+                "unknown": 5,
+                "unknown_tags": ["TAG-14", "TAG-4", "TAG-16", "TAG-20", "TAG-7"]
+            },
+            "id": "sequence-37",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-3"],
+                        "payloads": ["TAG-14", "TAG-3", "TAG-4", "TAG-16"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-18", "TAG-14", "TAG-20"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-7"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_37_0",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_37_1",
+                        "tag": "TAG-26"
+                    },
+                    {
+                        "item_id": "itm_37_2",
+                        "tag": "TAG-29"
+                    },
+                    {
+                        "item_id": "itm_37_3",
+                        "tag": "TAG-5"
+                    },
+                    {
+                        "item_id": "itm_37_4",
+                        "tag": "TAG-26"
+                    },
+                    {
+                        "item_id": "itm_37_5",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_37_6",
+                        "tag": "TAG-1"
+                    },
+                    {
+                        "item_id": "itm_37_7",
+                        "tag": "TAG-3"
+                    },
+                    {
+                        "item_id": "itm_37_8",
+                        "tag": "TAG-13"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-9",
+                    "TAG-26",
+                    "TAG-12",
+                    "TAG-11",
+                    "TAG-7",
+                    "TAG-4",
+                    "TAG-27",
+                    "TAG-25",
+                    "TAG-23"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-9", "TAG-26", "TAG-12", "TAG-11"],
+                        "fresh": ["TAG-9", "TAG-26", "TAG-12", "TAG-11"]
+                    },
+                    {
+                        "accepted": ["TAG-7", "TAG-4"],
+                        "fresh": ["TAG-14", "TAG-7", "TAG-4"]
+                    },
+                    {
+                        "accepted": ["TAG-25"],
+                        "fresh": ["TAG-27", "TAG-25"]
+                    },
+                    {
+                        "accepted": ["TAG-27", "TAG-23"],
+                        "fresh": ["TAG-27", "TAG-23"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-9", "TAG-26", "TAG-12", "TAG-7", "TAG-27", "TAG-23"],
+                "matched": 3,
+                "matched_tags": ["TAG-11", "TAG-4", "TAG-25"],
+                "missing": 2,
+                "missing_tags": ["TAG-24", "TAG-1"],
+                "unknown": 6,
+                "unknown_tags": ["TAG-9", "TAG-26", "TAG-12", "TAG-7", "TAG-27", "TAG-23"]
+            },
+            "id": "sequence-38",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-9", "TAG-26", "", "TAG-12", "TAG-11"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-14"],
+                        "payloads": ["TAG-14", "TAG-7", "TAG-4"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-27"],
+                        "payloads": ["TAG-27", "TAG-25", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-11", "TAG-11", "TAG-27", "TAG-23"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_38_0",
+                        "tag": "TAG-11"
+                    },
+                    {
+                        "item_id": "itm_38_1",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_38_2",
+                        "tag": "TAG-4"
+                    },
+                    {
+                        "item_id": "itm_38_3",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_38_4",
+                        "tag": "TAG-1"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-18", "TAG-29", "TAG-6"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-18", "TAG-29", "TAG-6"],
+                        "fresh": ["TAG-18", "TAG-29", "TAG-6"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-18", "TAG-29", "TAG-6"],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 1,
+                "missing_tags": ["TAG-10"],
+                "unknown": 3,
+                "unknown_tags": ["TAG-18", "TAG-29", "TAG-6"]
+            },
+            "id": "sequence-39",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-18", "TAG-29", "TAG-6"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_39_0",
+                        "tag": "TAG-10"
+                    },
+                    {
+                        "item_id": "itm_39_1",
+                        "tag": "TAG-10"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-20",
+                    "TAG-16",
+                    "TAG-21",
+                    "TAG-1",
+                    "TAG-4",
+                    "TAG-13",
+                    "TAG-12",
+                    "TAG-26",
+                    "TAG-25",
+                    "TAG-19",
+                    "TAG-3",
+                    "TAG-8",
+                    "TAG-18",
+                    "TAG-24",
+                    "TAG-9",
+                    "TAG-10",
+                    "TAG-15",
+                    "TAG-7",
+                    "TAG-2"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-20", "TAG-16"],
+                        "fresh": ["TAG-20", "TAG-16"]
+                    },
+                    {
+                        "accepted": ["TAG-21", "TAG-1", "TAG-4", "TAG-13"],
+                        "fresh": ["TAG-21", "TAG-1", "TAG-4", "TAG-13"]
+                    },
+                    {
+                        "accepted": ["TAG-12"],
+                        "fresh": ["TAG-12", "TAG-26"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-25"],
+                        "fresh": ["TAG-25"]
+                    },
+                    {
+                        "accepted": ["TAG-19", "TAG-3", "TAG-8", "TAG-18"],
+                        "fresh": ["TAG-19", "TAG-3", "TAG-8", "TAG-18"]
+                    },
+                    {
+                        "accepted": ["TAG-26", "TAG-24", "TAG-9"],
+                        "fresh": ["TAG-26", "TAG-24", "TAG-9"]
+                    },
+                    {
+                        "accepted": ["TAG-10", "TAG-7"],
+                        "fresh": ["TAG-10", "TAG-15", "TAG-7"]
+                    },
+                    {
+                        "accepted": ["TAG-2"],
+                        "fresh": ["TAG-2", "TAG-17"]
+                    },
+                    {
+                        "accepted": ["TAG-15"],
+                        "fresh": ["TAG-15", "TAG-17"]
+                    }
+                ],
+                "item_ids_to_remove": [
+                    "itm_40_0",
+                    "itm_40_1",
+                    "itm_40_2",
+                    "itm_40_3",
+                    "itm_40_4",
+                    "itm_40_7",
+                    "itm_40_8",
+                    "itm_40_9"
+                ],
+                "items_to_create": [],
+                "matched": 7,
+                "matched_tags": ["TAG-16", "TAG-13", "TAG-12", "TAG-25", "TAG-18", "TAG-10", "TAG-15"],
+                "missing": 2,
+                "missing_tags": ["TAG-17", "TAG-22"],
+                "unknown": 12,
+                "unknown_tags": [
+                    "TAG-20",
+                    "TAG-21",
+                    "TAG-1",
+                    "TAG-4",
+                    "TAG-26",
+                    "TAG-19",
+                    "TAG-3",
+                    "TAG-8",
+                    "TAG-24",
+                    "TAG-9",
+                    "TAG-7",
+                    "TAG-2"
+                ]
+            },
+            "id": "sequence-40",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-20", "TAG-16"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-16", "TAG-21", "TAG-1", "TAG-4", "TAG-13"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-26"],
+                        "payloads": ["TAG-12", "TAG-20", "TAG-26", "TAG-4"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-21"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-25", "TAG-13", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-19", "TAG-3", "TAG-8", "TAG-18"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-26", "TAG-24", "TAG-24", "TAG-9"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-15"],
+                        "payloads": ["TAG-10", "TAG-15", "TAG-7", "TAG-10"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-17"],
+                        "payloads": ["TAG-2", "TAG-17", "TAG-24"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-17"],
+                        "payloads": ["TAG-7", "TAG-15", "TAG-17"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_40_0",
+                        "tag": "TAG-10"
+                    },
+                    {
+                        "item_id": "itm_40_1",
+                        "tag": "TAG-16"
+                    },
+                    {
+                        "item_id": "itm_40_2",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_40_3",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_40_4",
+                        "tag": "TAG-10"
+                    },
+                    {
+                        "item_id": "itm_40_5",
+                        "tag": "TAG-17"
+                    },
+                    {
+                        "item_id": "itm_40_6",
+                        "tag": "TAG-22"
+                    },
+                    {
+                        "item_id": "itm_40_7",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_40_8",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_40_9",
+                        "tag": "TAG-12"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-1", "TAG-30", "TAG-5", "TAG-8", "TAG-24", "TAG-23", "TAG-12"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-1", "TAG-30", "TAG-5"],
+                        "fresh": ["TAG-1", "TAG-30", "TAG-6", "TAG-5"]
+                    },
+                    {
+                        "accepted": ["TAG-8"],
+                        "fresh": ["TAG-8"]
+                    },
+                    {
+                        "accepted": ["TAG-24", "TAG-23"],
+                        "fresh": ["TAG-24", "TAG-23"]
+                    },
+                    {
+                        "accepted": ["TAG-12"],
+                        "fresh": ["TAG-12"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-1", "TAG-30", "TAG-5", "TAG-8", "TAG-24", "TAG-23", "TAG-12"],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 1,
+                "missing_tags": ["TAG-16"],
+                "unknown": 7,
+                "unknown_tags": ["TAG-1", "TAG-30", "TAG-5", "TAG-8", "TAG-24", "TAG-23", "TAG-12"]
+            },
+            "id": "sequence-41",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-6"],
+                        "payloads": ["TAG-1", "", "TAG-30", "TAG-6", "TAG-5"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-8"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-24", "TAG-23"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-23", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-8"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_41_0",
+                        "tag": "TAG-16"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-2", "TAG-13", "TAG-16", "TAG-18", "TAG-28", "TAG-22"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-2", "TAG-13", "TAG-16", "TAG-18", "TAG-28"],
+                        "fresh": ["TAG-2", "TAG-13", "TAG-16", "TAG-18", "TAG-28"]
+                    },
+                    {
+                        "accepted": ["TAG-22"],
+                        "fresh": ["TAG-22"]
+                    }
+                ],
+                "item_ids_to_remove": ["itm_42_1"],
+                "items_to_create": [],
+                "matched": 1,
+                "matched_tags": ["TAG-2"],
+                "missing": 3,
+                "missing_tags": ["TAG-30", "TAG-21", "TAG-25"],
+                "unknown": 5,
+                "unknown_tags": ["TAG-13", "TAG-16", "TAG-18", "TAG-28", "TAG-22"]
+            },
+            "id": "sequence-42",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-2", "TAG-13", "TAG-16", "TAG-18", "TAG-28"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-22"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_42_0",
+                        "tag": "TAG-30"
+                    },
+                    {
+                        "item_id": "itm_42_1",
+                        "tag": "TAG-2"
+                    },
+                    {
+                        "item_id": "itm_42_2",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_42_3",
+                        "tag": "TAG-25"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-16", "TAG-26"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-16", "TAG-26"],
+                        "fresh": ["TAG-16", "TAG-26"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 0,
+                "missing_tags": [],
+                "unknown": 2,
+                "unknown_tags": ["TAG-16", "TAG-26"]
+            },
+            "id": "sequence-43",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-16", "TAG-26"]
+                    }
+                ],
+                "group": [],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-21",
+                    "TAG-17",
+                    "TAG-28",
+                    "TAG-6",
+                    "TAG-11",
+                    "TAG-15",
+                    "TAG-4",
+                    "TAG-22",
+                    "TAG-9",
+                    "TAG-3",
+                    "TAG-13",
+                    "TAG-30"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-21", "TAG-17", "TAG-28", "TAG-6"],
+                        "fresh": ["TAG-21", "TAG-17", "TAG-18", "TAG-28", "TAG-6"]
+                    },
+                    {
+                        "accepted": ["TAG-15"],
+                        "fresh": ["TAG-24", "TAG-11", "TAG-15"]
+                    },
+                    {
+                        "accepted": ["TAG-4", "TAG-22"],
+                        "fresh": ["TAG-12", "TAG-4", "TAG-22"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-11"],
+                        "fresh": ["TAG-11"]
+                    },
+                    {
+                        "accepted": ["TAG-9", "TAG-3"],
+                        "fresh": ["TAG-9", "TAG-3"]
+                    },
+                    {
+                        "accepted": ["TAG-13", "TAG-30"],
+                        "fresh": ["TAG-13", "TAG-30"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [
+                    "TAG-28",
+                    "TAG-6",
+                    "TAG-11",
+                    "TAG-15",
+                    "TAG-4",
+                    "TAG-22",
+                    "TAG-9",
+                    "TAG-3",
+                    "TAG-30"
+                ],
+                "matched": 3,
+                "matched_tags": ["TAG-21", "TAG-17", "TAG-13"],
+                "missing": 5,
+                "missing_tags": ["TAG-12", "TAG-26", "TAG-5", "TAG-8", "TAG-2"],
+                "unknown": 9,
+                "unknown_tags": [
+                    "TAG-28",
+                    "TAG-6",
+                    "TAG-11",
+                    "TAG-15",
+                    "TAG-4",
+                    "TAG-22",
+                    "TAG-9",
+                    "TAG-3",
+                    "TAG-30"
+                ]
+            },
+            "id": "sequence-44",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-18"],
+                        "payloads": ["TAG-21", "TAG-17", "TAG-18", "TAG-28", "TAG-6"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-24", "TAG-11"],
+                        "payloads": ["TAG-24", "TAG-11", "TAG-24", "TAG-15"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-12"],
+                        "payloads": ["TAG-12", "TAG-4", "", "TAG-22"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["", "TAG-11"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-9", "TAG-3", "TAG-15", "TAG-3"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-21"],
+                        "payloads": ["TAG-13", "TAG-9", "TAG-30", "TAG-21"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_44_0",
+                        "tag": "TAG-12"
+                    },
+                    {
+                        "item_id": "itm_44_1",
+                        "tag": "TAG-17"
+                    },
+                    {
+                        "item_id": "itm_44_2",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_44_3",
+                        "tag": "TAG-26"
+                    },
+                    {
+                        "item_id": "itm_44_4",
+                        "tag": "TAG-5"
+                    },
+                    {
+                        "item_id": "itm_44_5",
+                        "tag": "TAG-8"
+                    },
+                    {
+                        "item_id": "itm_44_6",
+                        "tag": "TAG-2"
+                    },
+                    {
+                        "item_id": "itm_44_7",
+                        "tag": "TAG-12"
+                    },
+                    {
+                        "item_id": "itm_44_8",
+                        "tag": "TAG-13"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-8", "TAG-6"],
+                "frames": [
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-8", "TAG-6"],
+                        "fresh": ["TAG-8", "TAG-6", "TAG-15"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 4,
+                "missing_tags": ["TAG-2", "TAG-15", "TAG-25", "TAG-5"],
+                "unknown": 2,
+                "unknown_tags": ["TAG-8", "TAG-6"]
+            },
+            "id": "sequence-45",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": ["TAG-15"],
+                        "payloads": ["TAG-8", "TAG-6", "TAG-15"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_45_0",
+                        "tag": "TAG-2"
+                    },
+                    {
+                        "item_id": "itm_45_1",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_45_2",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_45_3",
+                        "tag": "TAG-5"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-2",
+                    "TAG-4",
+                    "TAG-13",
+                    "TAG-20",
+                    "TAG-26",
+                    "TAG-15",
+                    "TAG-27",
+                    "TAG-21",
+                    "TAG-9",
+                    "TAG-11",
+                    "TAG-25",
+                    "TAG-5",
+                    "TAG-18",
+                    "TAG-12",
+                    "TAG-14"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-2", "TAG-4", "TAG-13"],
+                        "fresh": ["TAG-2", "TAG-4", "TAG-13"]
+                    },
+                    {
+                        "accepted": ["TAG-20"],
+                        "fresh": ["TAG-20"]
+                    },
+                    {
+                        "accepted": ["TAG-26", "TAG-15", "TAG-27"],
+                        "fresh": ["TAG-26", "TAG-15", "TAG-28", "TAG-27"]
+                    },
+                    {
+                        "accepted": ["TAG-21", "TAG-9", "TAG-11"],
+                        "fresh": ["TAG-21", "TAG-9", "TAG-11"]
+                    },
+                    {
+                        "accepted": ["TAG-25"],
+                        "fresh": ["TAG-7", "TAG-25"]
+                    },
+                    {
+                        "accepted": ["TAG-5", "TAG-18"],
+                        "fresh": ["TAG-5", "TAG-18"]
+                    },
+                    {
+                        "accepted": ["TAG-12"],
+                        "fresh": ["TAG-12", "TAG-23"]
+                    },
+                    {
+                        "accepted": ["TAG-14"],
+                        "fresh": ["TAG-14"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": ["itm_46_1", "itm_46_2", "itm_46_3", "itm_46_4"],
+                "items_to_create": [],
+                "matched": 4,
+                "matched_tags": ["TAG-15", "TAG-5", "TAG-12", "TAG-14"],
+                "missing": 2,
+                "missing_tags": ["TAG-1", "TAG-19"],
+                "unknown": 11,
+                "unknown_tags": [
+                    "TAG-2",
+                    "TAG-4",
+                    "TAG-13",
+                    "TAG-20",
+                    "TAG-26",
+                    "TAG-27",
+                    "TAG-21",
+                    "TAG-9",
+                    "TAG-11",
+                    "TAG-25",
+                    "TAG-18"
+                ]
+            },
+            "id": "sequence-46",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-2", "", "TAG-2", "TAG-4", "TAG-13"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-20"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-28"],
+                        "payloads": ["TAG-26", "TAG-15", "TAG-28", "TAG-27"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-21", "TAG-9", "TAG-11"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-7"],
+                        "payloads": ["TAG-7", "TAG-27", "TAG-7", "TAG-25"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-5", "TAG-18"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-23"],
+                        "payloads": ["TAG-12", "TAG-23", "TAG-20"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-14", "TAG-2"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_46_0",
+                        "tag": "TAG-1"
+                    },
+                    {
+                        "item_id": "itm_46_1",
+                        "tag": "TAG-5"
+                    },
+                    {
+                        "item_id": "itm_46_2",
+                        "tag": "TAG-14"
+                    },
+                    {
+                        "item_id": "itm_46_3",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_46_4",
+                        "tag": "TAG-12"
+                    },
+                    {
+                        "item_id": "itm_46_5",
+                        "tag": "TAG-19"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-16", "TAG-13", "TAG-3", "TAG-11", "TAG-4", "TAG-28", "TAG-8"],
+                "frames": [
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-16", "TAG-13"],
+                        "fresh": ["TAG-16", "TAG-13"]
+                    },
+                    {
+                        "accepted": ["TAG-3"],
+                        "fresh": ["TAG-3", "TAG-1"]
+                    },
+                    {
+                        "accepted": ["TAG-11"],
+                        "fresh": ["TAG-11"]
+                    },
+                    {
+                        "accepted": ["TAG-4", "TAG-28", "TAG-8"],
+                        "fresh": ["TAG-4", "TAG-28", "TAG-8"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-16", "TAG-13", "TAG-3", "TAG-11", "TAG-4", "TAG-28", "TAG-8"],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 0,
+                "missing_tags": [],
+                "unknown": 7,
+                "unknown_tags": ["TAG-16", "TAG-13", "TAG-3", "TAG-11", "TAG-4", "TAG-28", "TAG-8"]
+            },
+            "id": "sequence-47",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-16", "TAG-13"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-1"],
+                        "payloads": ["TAG-13", "TAG-3", "TAG-3", "TAG-1"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-16", "TAG-11"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-3", "TAG-4", "TAG-28", "TAG-8"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    }
+                ],
+                "group": [],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-2",
+                    "TAG-12",
+                    "TAG-17",
+                    "TAG-19",
+                    "TAG-18",
+                    "TAG-9",
+                    "TAG-3",
+                    "TAG-30",
+                    "TAG-13",
+                    "TAG-7",
+                    "TAG-23"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-12"],
+                        "fresh": ["TAG-2", "TAG-12"]
+                    },
+                    {
+                        "accepted": ["TAG-17"],
+                        "fresh": ["TAG-17"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-19", "TAG-18", "TAG-9"],
+                        "fresh": ["TAG-19", "TAG-18", "TAG-9"]
+                    },
+                    {
+                        "accepted": ["TAG-3"],
+                        "fresh": ["TAG-3", "TAG-26"]
+                    },
+                    {
+                        "accepted": ["TAG-30"],
+                        "fresh": ["TAG-30"]
+                    },
+                    {
+                        "accepted": ["TAG-2", "TAG-13"],
+                        "fresh": ["TAG-2", "TAG-13"]
+                    },
+                    {
+                        "accepted": ["TAG-7", "TAG-23"],
+                        "fresh": ["TAG-7", "TAG-23"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 2,
+                "matched_tags": ["TAG-12", "TAG-7"],
+                "missing": 4,
+                "missing_tags": ["TAG-1", "TAG-21", "TAG-14", "TAG-28"],
+                "unknown": 9,
+                "unknown_tags": [
+                    "TAG-2",
+                    "TAG-17",
+                    "TAG-19",
+                    "TAG-18",
+                    "TAG-9",
+                    "TAG-3",
+                    "TAG-30",
+                    "TAG-13",
+                    "TAG-23"
+                ]
+            },
+            "id": "sequence-48",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": ["TAG-2"],
+                        "payloads": ["TAG-2", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": [""],
+                        "payloads": ["", "TAG-17"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-19", "TAG-18", "TAG-9"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-26"],
+                        "payloads": ["TAG-3", "TAG-26", "TAG-26"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-30", "TAG-9", "TAG-9"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-17"],
+                        "payloads": ["", "TAG-2", "TAG-17", "TAG-13"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-9", "TAG-7", "TAG-23", "TAG-19"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_48_0",
+                        "tag": "TAG-12"
+                    },
+                    {
+                        "item_id": "itm_48_1",
+                        "tag": "TAG-1"
+                    },
+                    {
+                        "item_id": "itm_48_2",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_48_3",
+                        "tag": "TAG-14"
+                    },
+                    {
+                        "item_id": "itm_48_4",
+                        "tag": "TAG-7"
+                    },
+                    {
+                        "item_id": "itm_48_5",
+                        "tag": "TAG-28"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-9", "TAG-8", "TAG-15", "TAG-18", "TAG-23"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-9", "TAG-8", "TAG-15", "TAG-18", "TAG-23"],
+                        "fresh": ["TAG-9", "TAG-8", "TAG-15", "TAG-18", "TAG-23"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 1,
+                "matched_tags": ["TAG-8"],
+                "missing": 8,
+                "missing_tags": [
+                    "TAG-6",
+                    "TAG-19",
+                    "TAG-12",
+                    "TAG-11",
+                    "TAG-24",
+                    "TAG-28",
+                    "TAG-29",
+                    "TAG-27"
+                ],
+                "unknown": 4,
+                "unknown_tags": ["TAG-9", "TAG-15", "TAG-18", "TAG-23"]
+            },
+            "id": "sequence-49",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-9", "TAG-8", "TAG-15", "TAG-18", "TAG-23"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_49_0",
+                        "tag": "TAG-6"
+                    },
+                    {
+                        "item_id": "itm_49_1",
+                        "tag": "TAG-19"
+                    },
+                    {
+                        "item_id": "itm_49_2",
+                        "tag": "TAG-12"
+                    },
+                    {
+                        "item_id": "itm_49_3",
+                        "tag": "TAG-11"
+                    },
+                    {
+                        "item_id": "itm_49_4",
+                        "tag": "TAG-8"
+                    },
+                    {
+                        "item_id": "itm_49_5",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_49_6",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_49_7",
+                        "tag": "TAG-28"
+                    },
+                    {
+                        "item_id": "itm_49_8",
+                        "tag": "TAG-11"
+                    },
+                    {
+                        "item_id": "itm_49_9",
+                        "tag": "TAG-28"
+                    },
+                    {
+                        "item_id": "itm_49_10",
+                        "tag": "TAG-29"
+                    },
+                    {
+                        "item_id": "itm_49_11",
+                        "tag": "TAG-27"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-22", "TAG-20", "TAG-2"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-22", "TAG-20", "TAG-2"],
+                        "fresh": ["TAG-22", "TAG-20", "TAG-2"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 1,
+                "missing_tags": ["TAG-7"],
+                "unknown": 3,
+                "unknown_tags": ["TAG-22", "TAG-20", "TAG-2"]
+            },
+            "id": "sequence-50",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-22", "TAG-20", "TAG-2"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_50_0",
+                        "tag": "TAG-7"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-5", "TAG-20", "TAG-25", "TAG-11", "TAG-29", "TAG-15", "TAG-9"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-5"],
+                        "fresh": ["TAG-5"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-20", "TAG-25", "TAG-11", "TAG-29"],
+                        "fresh": ["TAG-20", "TAG-25", "TAG-11", "TAG-29"]
+                    },
+                    {
+                        "accepted": ["TAG-15", "TAG-9"],
+                        "fresh": ["TAG-15", "TAG-9"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 0,
+                "missing_tags": [],
+                "unknown": 7,
+                "unknown_tags": ["TAG-5", "TAG-20", "TAG-25", "TAG-11", "TAG-29", "TAG-15", "TAG-9"]
+            },
+            "id": "sequence-51",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-5"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-20", "TAG-25", "TAG-11", "TAG-29"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-15", "TAG-9"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    }
+                ],
+                "group": [],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-26",
+                    "TAG-11",
+                    "TAG-2",
+                    "TAG-15",
+                    "TAG-16",
+                    "TAG-13",
+                    "TAG-20",
+                    "TAG-29",
+                    "TAG-5",
+                    "TAG-8"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-26", "TAG-11", "TAG-2", "TAG-15"],
+                        "fresh": ["TAG-26", "TAG-11", "TAG-2", "TAG-15"]
+                    },
+                    {
+                        "accepted": ["TAG-16"],
+                        "fresh": ["TAG-16"]
+                    },
+                    {
+                        "accepted": ["TAG-13"],
+                        "fresh": ["TAG-13", "TAG-20"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": ["TAG-3"]
+                    },
+                    {
+                        "accepted": ["TAG-29", "TAG-5", "TAG-20"],
+                        "fresh": ["TAG-29", "TAG-5", "TAG-20"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-8"],
+                        "fresh": ["TAG-8"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [
+                    "TAG-11",
+                    "TAG-2",
+                    "TAG-15",
+                    "TAG-16",
+                    "TAG-13",
+                    "TAG-20",
+                    "TAG-29",
+                    "TAG-5",
+                    "TAG-8"
+                ],
+                "matched": 1,
+                "matched_tags": ["TAG-26"],
+                "missing": 5,
+                "missing_tags": ["TAG-3", "TAG-25", "TAG-10", "TAG-30", "TAG-21"],
+                "unknown": 9,
+                "unknown_tags": [
+                    "TAG-11",
+                    "TAG-2",
+                    "TAG-15",
+                    "TAG-16",
+                    "TAG-13",
+                    "TAG-20",
+                    "TAG-29",
+                    "TAG-5",
+                    "TAG-8"
+                ]
+            },
+            "id": "sequence-52",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-26", "TAG-11", "TAG-2", "TAG-15"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-16"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-20"],
+                        "payloads": ["TAG-13", "TAG-13", "TAG-20"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-3"],
+                        "payloads": ["TAG-3"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-29", "TAG-5", "TAG-20", "", ""]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": [""]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-16", "TAG-26"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["", "TAG-13", "TAG-15", "TAG-8"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_52_0",
+                        "tag": "TAG-3"
+                    },
+                    {
+                        "item_id": "itm_52_1",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_52_2",
+                        "tag": "TAG-10"
+                    },
+                    {
+                        "item_id": "itm_52_3",
+                        "tag": "TAG-30"
+                    },
+                    {
+                        "item_id": "itm_52_4",
+                        "tag": "TAG-26"
+                    },
+                    {
+                        "item_id": "itm_52_5",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_52_6",
+                        "tag": "TAG-3"
+                    },
+                    {
+                        "item_id": "itm_52_7",
+                        "tag": "TAG-25"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-10",
+                    "TAG-23",
+                    "TAG-1",
+                    "TAG-12",
+                    "TAG-9",
+                    "TAG-8",
+                    "TAG-4",
+                    "TAG-5",
+                    "TAG-6",
+                    "TAG-11",
+                    "TAG-20",
+                    "TAG-21",
+                    "TAG-18"
+                ],
+                "frames": [
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-10", "TAG-23", "TAG-1"],
+                        "fresh": ["TAG-10", "TAG-23", "TAG-1"]
+                    },
+                    {
+                        "accepted": ["TAG-12"],
+                        "fresh": ["TAG-12"]
+                    },
+                    {
+                        "accepted": ["TAG-9", "TAG-8", "TAG-5"],
+                        "fresh": ["TAG-9", "TAG-8", "TAG-4", "TAG-5"]
+                    },
+                    {
+                        "accepted": ["TAG-6", "TAG-11", "TAG-20"],
+                        "fresh": ["TAG-6", "TAG-11", "TAG-20"]
+                    },
+                    {
+                        "accepted": ["TAG-21", "TAG-4", "TAG-18"],
+                        "fresh": ["TAG-21", "TAG-4", "TAG-18"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": ["itm_53_5", "itm_53_6", "itm_53_8"],
+                "items_to_create": [],
+                "matched": 3,
+                "matched_tags": ["TAG-23", "TAG-5", "TAG-20"],
+                "missing": 6,
+                "missing_tags": ["TAG-24", "TAG-3", "TAG-25", "TAG-14", "TAG-17", "TAG-29"],
+                "unknown": 10,
+                "unknown_tags": [
+                    "TAG-10",
+                    "TAG-1",
+                    "TAG-12",
+                    "TAG-9",
+                    "TAG-8",
+                    "TAG-4",
+                    "TAG-6",
+                    "TAG-11",
+                    "TAG-21",
+                    "TAG-18"
+                ]
+            },
+            "id": "sequence-53",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-10", "TAG-23", "TAG-10", "TAG-1"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-23"],
+                        "payloads": ["TAG-12", "TAG-23"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-4"],
+                        "payloads": ["TAG-9", "TAG-8", "TAG-4", "TAG-5"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-6", "TAG-5", "TAG-11", "TAG-20"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-20", "", "TAG-21", "TAG-4", "TAG-18"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-11"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-6", "TAG-5", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_53_0",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_53_1",
+                        "tag": "TAG-3"
+                    },
+                    {
+                        "item_id": "itm_53_2",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_53_3",
+                        "tag": "TAG-25"
+                    },
+                    {
+                        "item_id": "itm_53_4",
+                        "tag": "TAG-14"
+                    },
+                    {
+                        "item_id": "itm_53_5",
+                        "tag": "TAG-5"
+                    },
+                    {
+                        "item_id": "itm_53_6",
+                        "tag": "TAG-23"
+                    },
+                    {
+                        "item_id": "itm_53_7",
+                        "tag": "TAG-17"
+                    },
+                    {
+                        "item_id": "itm_53_8",
+                        "tag": "TAG-20"
+                    },
+                    {
+                        "item_id": "itm_53_9",
+                        "tag": "TAG-29"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-20", "TAG-12", "TAG-5", "TAG-3", "TAG-4"],
+                "frames": [
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-20", "TAG-12", "TAG-5", "TAG-3", "TAG-4"],
+                        "fresh": ["TAG-20", "TAG-12", "TAG-5", "TAG-3", "TAG-4"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": ["TAG-16"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 7,
+                "missing_tags": ["TAG-7", "TAG-10", "TAG-21", "TAG-13", "TAG-18", "TAG-15", "TAG-14"],
+                "unknown": 5,
+                "unknown_tags": ["TAG-20", "TAG-12", "TAG-5", "TAG-3", "TAG-4"]
+            },
+            "id": "sequence-54",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-20", "TAG-12", "TAG-5", "TAG-3", "TAG-4"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-16"],
+                        "payloads": ["TAG-16", "TAG-16"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_54_0",
+                        "tag": "TAG-7"
+                    },
+                    {
+                        "item_id": "itm_54_1",
+                        "tag": "TAG-10"
+                    },
+                    {
+                        "item_id": "itm_54_2",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_54_3",
+                        "tag": "TAG-13"
+                    },
+                    {
+                        "item_id": "itm_54_4",
+                        "tag": "TAG-18"
+                    },
+                    {
+                        "item_id": "itm_54_5",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_54_6",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_54_7",
+                        "tag": "TAG-14"
+                    },
+                    {
+                        "item_id": "itm_54_8",
+                        "tag": "TAG-7"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-23",
+                    "TAG-9",
+                    "TAG-15",
+                    "TAG-5",
+                    "TAG-28",
+                    "TAG-27",
+                    "TAG-2",
+                    "TAG-14",
+                    "TAG-11",
+                    "TAG-25",
+                    "TAG-18",
+                    "TAG-16",
+                    "TAG-8",
+                    "TAG-12",
+                    "TAG-30",
+                    "TAG-13",
+                    "TAG-17"
+                ],
+                "frames": [
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-9", "TAG-15", "TAG-5"],
+                        "fresh": ["TAG-23", "TAG-9", "TAG-15", "TAG-5"]
+                    },
+                    {
+                        "accepted": ["TAG-28", "TAG-27"],
+                        "fresh": ["TAG-28", "TAG-27"]
+                    },
+                    {
+                        "accepted": ["TAG-2", "TAG-14", "TAG-11"],
+                        "fresh": ["TAG-24", "TAG-2", "TAG-14", "TAG-11"]
+                    },
+                    {
+                        "accepted": ["TAG-25", "TAG-23", "TAG-18"],
+                        "fresh": ["TAG-25", "TAG-23", "TAG-18"]
+                    },
+                    {
+                        "accepted": ["TAG-16"],
+                        "fresh": ["TAG-21", "TAG-16", "TAG-24"]
+                    },
+                    {
+                        "accepted": ["TAG-8", "TAG-12"],
+                        "fresh": ["TAG-8", "TAG-12"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-30", "TAG-13", "TAG-17"],
+                        "fresh": ["TAG-30", "TAG-13", "TAG-17"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [
+                    "TAG-23",
+                    "TAG-9",
+                    "TAG-15",
+                    "TAG-5",
+                    "TAG-28",
+                    "TAG-27",
+                    "TAG-2",
+                    "TAG-14",
+                    "TAG-11",
+                    "TAG-25",
+                    "TAG-18",
+                    "TAG-16",
+                    "TAG-8",
+                    "TAG-12",
+                    "TAG-30",
+                    "TAG-13",
+                    "TAG-17"
+                ],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 1,
+                "missing_tags": ["TAG-3"],
+                "unknown": 17,
+                "unknown_tags": [
+                    "TAG-23",
+                    "TAG-9",
+                    "TAG-15",
+                    "TAG-5",
+                    "TAG-28",
+                    "TAG-27",
+                    "TAG-2",
+                    "TAG-14",
+                    "TAG-11",
+                    "TAG-25",
+                    "TAG-18",
+                    "TAG-16",
+                    "TAG-8",
+                    "TAG-12",
+                    "TAG-30",
+                    "TAG-13",
+                    "TAG-17"
+                ]
+            },
+            "id": "sequence-55",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": ["TAG-23"],
+                        "payloads": ["TAG-23", "TAG-9", "TAG-15", "TAG-5", "TAG-9"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-28", "TAG-27", "TAG-9"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-24"],
+                        "payloads": ["TAG-24", "TAG-2", "TAG-14", "TAG-11", ""]
+                    },
+                    {
+                        "anchor_fails": ["TAG-9"],
+                        "payloads": ["TAG-25", "TAG-23", "TAG-18", "TAG-18", "TAG-9"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-24", "TAG-21"],
+                        "payloads": ["TAG-21", "TAG-16", "TAG-24", "TAG-21"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-28", "TAG-8", "TAG-16", "TAG-14", "TAG-12"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": ["TAG-27"],
+                        "payloads": ["TAG-30", "TAG-13", "TAG-27", "", "TAG-17"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_55_0",
+                        "tag": "TAG-3"
+                    }
+                ],
+                "intent": "add"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-16",
+                    "TAG-20",
+                    "TAG-14",
+                    "TAG-22",
+                    "TAG-19",
+                    "TAG-5",
+                    "TAG-13",
+                    "TAG-24",
+                    "TAG-28",
+                    "TAG-25",
+                    "TAG-10",
+                    "TAG-27"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-16"],
+                        "fresh": ["TAG-16"]
+                    },
+                    {
+                        "accepted": ["TAG-20", "TAG-14"],
+                        "fresh": ["TAG-1", "TAG-20", "TAG-14"]
+                    },
+                    {
+                        "accepted": ["TAG-22", "TAG-19", "TAG-5", "TAG-13"],
+                        "fresh": ["TAG-1", "TAG-22", "TAG-19", "TAG-5", "TAG-13"]
+                    },
+                    {
+                        "accepted": ["TAG-24"],
+                        "fresh": ["TAG-24"]
+                    },
+                    {
+                        "accepted": ["TAG-28", "TAG-25", "TAG-10", "TAG-27"],
+                        "fresh": ["TAG-28", "TAG-25", "TAG-10", "TAG-27"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 2,
+                "matched_tags": ["TAG-19", "TAG-24"],
+                "missing": 4,
+                "missing_tags": ["TAG-4", "TAG-15", "TAG-21", "TAG-29"],
+                "unknown": 10,
+                "unknown_tags": [
+                    "TAG-16",
+                    "TAG-20",
+                    "TAG-14",
+                    "TAG-22",
+                    "TAG-5",
+                    "TAG-13",
+                    "TAG-28",
+                    "TAG-25",
+                    "TAG-10",
+                    "TAG-27"
+                ]
+            },
+            "id": "sequence-56",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-16"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-1"],
+                        "payloads": ["TAG-1", "TAG-20", "TAG-14", "TAG-16"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-1"],
+                        "payloads": ["TAG-1", "TAG-22", "TAG-19", "TAG-5", "TAG-13"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-24"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-28", "TAG-25", "TAG-10", "TAG-27", "TAG-25"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_56_0",
+                        "tag": "TAG-4"
+                    },
+                    {
+                        "item_id": "itm_56_1",
+                        "tag": "TAG-15"
+                    },
+                    {
+                        "item_id": "itm_56_2",
+                        "tag": "TAG-21"
+                    },
+                    {
+                        "item_id": "itm_56_3",
+                        "tag": "TAG-19"
+                    },
+                    {
+                        "item_id": "itm_56_4",
+                        "tag": "TAG-29"
+                    },
+                    {
+                        "item_id": "itm_56_5",
+                        "tag": "TAG-24"
+                    },
+                    {
+                        "item_id": "itm_56_6",
+                        "tag": "TAG-19"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": ["TAG-4", "TAG-24", "TAG-8", "TAG-3", "TAG-18"],
+                "frames": [
+                    {
+                        "accepted": ["TAG-4", "TAG-24", "TAG-8"],
+                        "fresh": ["TAG-4", "TAG-24", "TAG-8"]
+                    },
+                    {
+                        "accepted": ["TAG-3", "TAG-18"],
+                        "fresh": ["TAG-3", "TAG-18"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 1,
+                "missing_tags": ["TAG-5"],
+                "unknown": 5,
+                "unknown_tags": ["TAG-4", "TAG-24", "TAG-8", "TAG-3", "TAG-18"]
+            },
+            "id": "sequence-57",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-4", "TAG-24", "TAG-8", ""]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-3", "TAG-18", "TAG-4"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-4"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_57_0",
+                        "tag": "TAG-5"
+                    }
+                ],
+                "intent": "verify"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-1",
+                    "TAG-11",
+                    "TAG-17",
+                    "TAG-10",
+                    "TAG-3",
+                    "TAG-19",
+                    "TAG-23",
+                    "TAG-28",
+                    "TAG-12"
+                ],
+                "frames": [
+                    {
+                        "accepted": ["TAG-1"],
+                        "fresh": ["TAG-1"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-11", "TAG-17", "TAG-10"],
+                        "fresh": ["TAG-11", "TAG-17", "TAG-10"]
+                    },
+                    {
+                        "accepted": ["TAG-19"],
+                        "fresh": ["TAG-3", "TAG-19"]
+                    },
+                    {
+                        "accepted": ["TAG-23", "TAG-28"],
+                        "fresh": ["TAG-23", "TAG-28"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-12", "TAG-3"],
+                        "fresh": ["TAG-12", "TAG-14", "TAG-3"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": [],
+                "matched": 0,
+                "matched_tags": [],
+                "missing": 1,
+                "missing_tags": ["TAG-9"],
+                "unknown": 9,
+                "unknown_tags": [
+                    "TAG-1",
+                    "TAG-11",
+                    "TAG-17",
+                    "TAG-10",
+                    "TAG-3",
+                    "TAG-19",
+                    "TAG-23",
+                    "TAG-28",
+                    "TAG-12"
+                ]
+            },
+            "id": "sequence-58",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-1"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": ["TAG-1"],
+                        "payloads": ["TAG-11", "TAG-1", "TAG-17", "TAG-10", "TAG-1"]
+                    },
+                    {
+                        "anchor_fails": ["TAG-3"],
+                        "payloads": ["TAG-3", "TAG-19"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-23", "TAG-11", "TAG-28"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": ["TAG-14"],
+                        "payloads": ["TAG-12", "TAG-14", "TAG-3"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_58_0",
+                        "tag": "TAG-9"
+                    }
+                ],
+                "intent": "remove"
+            }
+        },
+        {
+            "expected": {
+                "counted": [
+                    "TAG-21",
+                    "TAG-7",
+                    "TAG-1",
+                    "TAG-6",
+                    "TAG-22",
+                    "TAG-15",
+                    "TAG-5",
+                    "TAG-26",
+                    "TAG-24"
+                ],
+                "frames": [
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-21", "TAG-7", "TAG-1"],
+                        "fresh": ["TAG-21", "TAG-7", "TAG-1"]
+                    },
+                    {
+                        "accepted": ["TAG-6", "TAG-22"],
+                        "fresh": ["TAG-6", "TAG-22"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-15", "TAG-5"],
+                        "fresh": ["TAG-15", "TAG-5"]
+                    },
+                    {
+                        "accepted": [],
+                        "fresh": []
+                    },
+                    {
+                        "accepted": ["TAG-26", "TAG-24"],
+                        "fresh": ["TAG-26", "TAG-24"]
+                    }
+                ],
+                "item_ids_to_remove": [],
+                "items_to_create": ["TAG-21", "TAG-6", "TAG-22", "TAG-15", "TAG-5", "TAG-26", "TAG-24"],
+                "matched": 2,
+                "matched_tags": ["TAG-7", "TAG-1"],
+                "missing": 0,
+                "missing_tags": [],
+                "unknown": 7,
+                "unknown_tags": ["TAG-21", "TAG-6", "TAG-22", "TAG-15", "TAG-5", "TAG-26", "TAG-24"]
+            },
+            "id": "sequence-59",
+            "input": {
+                "frames": [
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-21", "TAG-7", "TAG-1"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["", "TAG-6", "TAG-22"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": []
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-15", "TAG-5"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-22"]
+                    },
+                    {
+                        "anchor_fails": [],
+                        "payloads": ["TAG-5", "TAG-5", "TAG-26", "TAG-24"]
+                    }
+                ],
+                "group": [
+                    {
+                        "item_id": "itm_59_0",
+                        "tag": "TAG-7"
+                    },
+                    {
+                        "item_id": "itm_59_1",
+                        "tag": "TAG-7"
+                    },
+                    {
+                        "item_id": "itm_59_2",
+                        "tag": "TAG-1"
+                    }
+                ],
+                "intent": "add"
+            }
+        }
+    ],
+    "description": "Specification vectors (no legacy equivalent): payload dedup across frames with anchor-placement commit, then reconciliation against the group into matched/unknown/missing and the intent's actions.",
+    "generator": {
+        "rng": "splitmix64",
+        "seed": "1592590347"
+    },
+    "origin": "engine",
+    "schema": "timbereye.golden/v1",
+    "source": "Timbereye reference case",
+    "suite": "qr_count",
+    "tolerance": {
+        "other_languages": {
+            "absolute": 1e-12,
+            "float32_fields_relative": 1e-6,
+            "note": "Fields derived from float32 arithmetic (tag scale, raycast distances, camera motion) may differ in the last float32 ulp across libm implementations; compare them with float32_fields_relative.",
+            "relative": 1e-9
+        },
+        "swift": "exact"
+    }
+}

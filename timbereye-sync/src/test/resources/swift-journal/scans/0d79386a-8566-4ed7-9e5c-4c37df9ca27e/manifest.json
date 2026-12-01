@@ -1,0 +1,52 @@
+{
+    "format": "timbereye.journal.scan",
+    "images": [],
+    "items": [],
+    "observations": [
+        {
+            "first_seen_at": "2026-11-18T11:06:51.000Z",
+            "payload": "TE-1",
+            "sightings": 2
+        },
+        {
+            "first_seen_at": "2026-11-18T11:06:51.000Z",
+            "payload": "TE-2",
+            "sightings": 1
+        }
+    ],
+    "revision": 5,
+    "scan": {
+        "attributes": {},
+        "client_id": "0d79386a-8566-4ed7-9e5c-4c37df9ca27e",
+        "device": {
+            "platform": "ios"
+        },
+        "ended_at": "2026-11-18T11:06:51.000Z",
+        "intent": "verify",
+        "metadata": [],
+        "method": "qr_count",
+        "sdk": {
+            "name": "timbereye-swift",
+            "version": "0.1.0-phase-a"
+        },
+        "started_at": "2026-11-18T11:06:51.000Z"
+    },
+    "state": "syncing",
+    "state_history": [
+        {
+            "at": "2026-11-18T11:06:51.000Z",
+            "state": "captured"
+        },
+        {
+            "at": "2026-11-18T11:06:51.000Z",
+            "state": "syncing"
+        }
+    ],
+    "sync": {
+        "attempts": 1,
+        "items_posted": ["x"],
+        "last_attempt_at": "2026-11-18T11:06:51.000Z",
+        "server_scan_id": "scn_1"
+    },
+    "version": 1
+}

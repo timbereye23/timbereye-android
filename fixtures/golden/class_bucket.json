@@ -1,0 +1,616 @@
+{
+    "cases": [
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-0",
+            "input": {
+                "short_cm": -1
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-1",
+            "input": {
+                "short_cm": 0
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-2",
+            "input": {
+                "short_cm": 10
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-3",
+            "input": {
+                "short_cm": 19.999999999
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8, 10],
+                "bucket_in": 8,
+                "label": "8\""
+            },
+            "id": "cm-4",
+            "input": {
+                "short_cm": 20
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8, 10],
+                "bucket_in": 8,
+                "label": "8\""
+            },
+            "id": "cm-5",
+            "input": {
+                "short_cm": 20.000000001
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8, 10],
+                "bucket_in": 8,
+                "label": "8\""
+            },
+            "id": "cm-6",
+            "input": {
+                "short_cm": 24.99
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [8, 10, 12],
+                "bucket_in": 10,
+                "label": "10\""
+            },
+            "id": "cm-7",
+            "input": {
+                "short_cm": 25
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [8, 10, 12],
+                "bucket_in": 10,
+                "label": "10\""
+            },
+            "id": "cm-8",
+            "input": {
+                "short_cm": 29.999
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [10, 12, 16],
+                "bucket_in": 12,
+                "label": "12\""
+            },
+            "id": "cm-9",
+            "input": {
+                "short_cm": 30
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [10, 12, 16],
+                "bucket_in": 12,
+                "label": "12\""
+            },
+            "id": "cm-10",
+            "input": {
+                "short_cm": 39.9999
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-11",
+            "input": {
+                "short_cm": 40
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-12",
+            "input": {
+                "short_cm": 55
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-13",
+            "input": {
+                "short_cm": 120
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [8, 10, 12],
+                "bucket_in": 10,
+                "label": "10\""
+            },
+            "id": "cm-14",
+            "input": {
+                "short_cm": 26.44
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-15",
+            "input": {
+                "short_cm": 5.92
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-16",
+            "input": {
+                "short_cm": 54.54
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [10, 12, 16],
+                "bucket_in": 12,
+                "label": "12\""
+            },
+            "id": "cm-17",
+            "input": {
+                "short_cm": 37.06
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [8, 10, 12],
+                "bucket_in": 10,
+                "label": "10\""
+            },
+            "id": "cm-18",
+            "input": {
+                "short_cm": 29.88
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-19",
+            "input": {
+                "short_cm": 18.72
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [10, 12, 16],
+                "bucket_in": 12,
+                "label": "12\""
+            },
+            "id": "cm-20",
+            "input": {
+                "short_cm": 30.740000000000002
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8, 10],
+                "bucket_in": 8,
+                "label": "8\""
+            },
+            "id": "cm-21",
+            "input": {
+                "short_cm": 23.04
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-22",
+            "input": {
+                "short_cm": 12.38
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [8, 10, 12],
+                "bucket_in": 10,
+                "label": "10\""
+            },
+            "id": "cm-23",
+            "input": {
+                "short_cm": 27.72
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-24",
+            "input": {
+                "short_cm": 10.700000000000001
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-25",
+            "input": {
+                "short_cm": 57.79
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-26",
+            "input": {
+                "short_cm": 55.49
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-27",
+            "input": {
+                "short_cm": 52.92
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-28",
+            "input": {
+                "short_cm": 52.52
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [10, 12, 16],
+                "bucket_in": 12,
+                "label": "12\""
+            },
+            "id": "cm-29",
+            "input": {
+                "short_cm": 35.160000000000004
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-30",
+            "input": {
+                "short_cm": 53.38
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8, 10],
+                "bucket_in": 8,
+                "label": "8\""
+            },
+            "id": "cm-31",
+            "input": {
+                "short_cm": 22.95
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [10, 12, 16],
+                "bucket_in": 12,
+                "label": "12\""
+            },
+            "id": "cm-32",
+            "input": {
+                "short_cm": 39.050000000000004
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-33",
+            "input": {
+                "short_cm": 46.65
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-34",
+            "input": {
+                "short_cm": 42.1
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-35",
+            "input": {
+                "short_cm": 10.870000000000001
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8, 10],
+                "bucket_in": 8,
+                "label": "8\""
+            },
+            "id": "cm-36",
+            "input": {
+                "short_cm": 23.94
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [8, 10, 12],
+                "bucket_in": 10,
+                "label": "10\""
+            },
+            "id": "cm-37",
+            "input": {
+                "short_cm": 28.310000000000002
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-38",
+            "input": {
+                "short_cm": 54.64
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-39",
+            "input": {
+                "short_cm": 57.82
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-40",
+            "input": {
+                "short_cm": 9.22
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [8, 10, 12],
+                "bucket_in": 10,
+                "label": "10\""
+            },
+            "id": "cm-41",
+            "input": {
+                "short_cm": 27.39
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-42",
+            "input": {
+                "short_cm": 54.6
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [8, 10, 12],
+                "bucket_in": 10,
+                "label": "10\""
+            },
+            "id": "cm-43",
+            "input": {
+                "short_cm": 27.830000000000002
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-44",
+            "input": {
+                "short_cm": 58.410000000000004
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-45",
+            "input": {
+                "short_cm": 7.98
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [8, 10, 12],
+                "bucket_in": 10,
+                "label": "10\""
+            },
+            "id": "cm-46",
+            "input": {
+                "short_cm": 26.080000000000002
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8, 10],
+                "bucket_in": 8,
+                "label": "8\""
+            },
+            "id": "cm-47",
+            "input": {
+                "short_cm": 20.54
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [10, 12, 16],
+                "bucket_in": 12,
+                "label": "12\""
+            },
+            "id": "cm-48",
+            "input": {
+                "short_cm": 35.660000000000004
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [10, 12, 16],
+                "bucket_in": 12,
+                "label": "12\""
+            },
+            "id": "cm-49",
+            "input": {
+                "short_cm": 38.37
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-50",
+            "input": {
+                "short_cm": 9.17
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [12, 16],
+                "bucket_in": 16,
+                "label": "16\""
+            },
+            "id": "cm-51",
+            "input": {
+                "short_cm": 56.44
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-52",
+            "input": {
+                "short_cm": 16.580000000000002
+            }
+        },
+        {
+            "expected": {
+                "allowed_with_this_dominant": [6, 8],
+                "bucket_in": 6,
+                "label": "Pulp"
+            },
+            "id": "cm-53",
+            "input": {
+                "short_cm": 14.68
+            }
+        }
+    ],
+    "description": "Diameter class bucket in inches from the short diameter in cm, its label, and the classes allowed next to it as dominant.",
+    "generator": {
+        "rng": "splitmix64",
+        "seed": "7"
+    },
+    "origin": "reference",
+    "schema": "timbereye.golden/v1",
+    "source": "Timbereye reference case",
+    "suite": "class_bucket",
+    "tolerance": {
+        "other_languages": {
+            "absolute": 1e-12,
+            "float32_fields_relative": 1e-6,
+            "note": "Fields derived from float32 arithmetic (tag scale, raycast distances, camera motion) may differ in the last float32 ulp across libm implementations; compare them with float32_fields_relative.",
+            "relative": 1e-9
+        },
+        "swift": "exact"
+    }
+}

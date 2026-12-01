@@ -1,0 +1,33 @@
+{
+    "format": "timbereye.journal.scan",
+    "images": [],
+    "items": [],
+    "observations": [],
+    "revision": 1,
+    "scan": {
+        "attributes": {},
+        "client_id": "787f5e69-1228-4fd7-9e29-18a2e5805a67",
+        "device": {
+            "platform": "ios"
+        },
+        "metadata": [],
+        "method": "qr_scale",
+        "sdk": {
+            "name": "timbereye-swift",
+            "version": "0.1.0-phase-a"
+        },
+        "started_at": "2026-11-18T11:07:01.000Z"
+    },
+    "state": "captured",
+    "state_history": [
+        {
+            "at": "2026-11-18T11:07:01.000Z",
+            "state": "captured"
+        }
+    ],
+    "sync": {
+        "attempts": 0,
+        "items_posted": []
+    },
+    "version": 1
+}

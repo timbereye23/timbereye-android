@@ -1,0 +1,148 @@
+{
+    "format": "timbereye.journal.scan",
+    "images": [
+        {
+            "byte_count": 68,
+            "captured_at": "2026-11-18T11:06:41.000Z",
+            "client_id": "9ade0cfe-d7aa-4291-ab06-e815a06824a8",
+            "content_type": "image/jpeg",
+            "file": "images/9ade0cfe-d7aa-4291-ab06-e815a06824a8.jpg",
+            "height": 1200,
+            "kind": "frame",
+            "sha256": "6aafbad39fafcc77baf7fe994d7ba3a718d245273c92ea59959f26ed230b198c",
+            "subject": "group",
+            "upload": {
+                "confirmed_at": "2026-11-18T11:06:41.000Z",
+                "server_id": "img_abc",
+                "status": "confirmed",
+                "uploaded_at": "2026-11-18T11:06:41.000Z"
+            },
+            "width": 1600
+        },
+        {
+            "byte_count": 84,
+            "captured_at": "2026-11-18T11:06:41.000Z",
+            "client_id": "7a332551-9cda-42ea-9d98-5b27dddf814d",
+            "content_type": "image/jpeg",
+            "file": "images/7a332551-9cda-42ea-9d98-5b27dddf814d.jpg",
+            "height": 640,
+            "item_client_id": "325509be-9796-48cf-8325-152d87e8ab08",
+            "kind": "log_end",
+            "region": [0.4, 0.3, 0.2, 0.27],
+            "sha256": "416532fe548f8c029b4f2ab308e84d44596f751ee6a3ead176377b18c8e9fdb7",
+            "source_image_client_id": "9ade0cfe-d7aa-4291-ab06-e815a06824a8",
+            "subject": "item",
+            "upload": {
+                "status": "pending"
+            },
+            "width": 640
+        }
+    ],
+    "items": [
+        {
+            "attributes": {
+                "length_m": 5.8,
+                "species": "okoume"
+            },
+            "client_id": "325509be-9796-48cf-8325-152d87e8ab08",
+            "created_at": "2026-11-18T11:06:41.000Z",
+            "image_client_id": "7a332551-9cda-42ea-9d98-5b27dddf814d",
+            "measurement": {
+                "client_id": "e76e86ae-6761-4fcd-bbd8-9d984f5f1f4c",
+                "created_at": "2026-11-18T11:06:41.000Z",
+                "detector": {
+                    "id": "stub",
+                    "version": "1"
+                },
+                "diameter_long_m": 0.504,
+                "diameter_one_m": 0.504,
+                "diameter_short_m": 0.4914,
+                "diameter_two_m": 0.4914,
+                "measured_rect": [0.1, 0.1, 0.8, 0.78],
+                "method": "qr_scale",
+                "points": {
+                    "diameter_one": [
+                        [0.51, 0.1],
+                        [0.51, 0.9]
+                    ],
+                    "diameter_two": [
+                        [0.9, 0.5],
+                        [0.12, 0.5]
+                    ],
+                    "tag_corners": [
+                        [0.44999999999999996, 0.45],
+                        [0.44999999999999996, 0.55],
+                        [0.55, 0.55],
+                        [0.55, 0.45]
+                    ]
+                },
+                "scale": {
+                    "meters_per_unit": 0.63,
+                    "source": "qr_tag",
+                    "tag_side_mm": 62
+                },
+                "stage": "device_estimate"
+            },
+            "tag": {
+                "payload": "TE-1",
+                "side_mm": 62,
+                "symbology": "qr"
+            }
+        }
+    ],
+    "observations": [],
+    "revision": 5,
+    "scan": {
+        "app_version": "3.4.0",
+        "attributes": {
+            "length_m": 5.8,
+            "species": "okoume"
+        },
+        "client_id": "857e8376-3c3c-4852-b9df-5c1cc4ab72df",
+        "detector": {
+            "id": "stub",
+            "version": "1"
+        },
+        "device": {
+            "model": "iPhone15,2",
+            "os": "iOS 18.1",
+            "platform": "ios"
+        },
+        "ended_at": "2026-11-18T11:06:41.000Z",
+        "group_id": "grp_7Qx",
+        "location": {
+            "accuracy_m": 5,
+            "captured_at": "2026-11-18T11:06:40.000Z",
+            "lat": -0.8037,
+            "lon": 11.6094
+        },
+        "metadata": [
+            {
+                "key": "a",
+                "value": "b"
+            },
+            {
+                "key": "containerNumber",
+                "value": "MSKU1234565"
+            }
+        ],
+        "method": "qr_scale",
+        "sdk": {
+            "name": "timbereye-swift",
+            "version": "0.1.0-phase-a"
+        },
+        "started_at": "2026-11-18T11:06:40.000Z"
+    },
+    "state": "captured",
+    "state_history": [
+        {
+            "at": "2026-11-18T11:06:40.000Z",
+            "state": "captured"
+        }
+    ],
+    "sync": {
+        "attempts": 0,
+        "items_posted": []
+    },
+    "version": 1
+}

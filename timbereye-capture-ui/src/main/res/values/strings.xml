@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Timbereye, Inc.. SPDX-License-Identifier: Apache-2.0 -->
+<!-- English. The target region is francophone: add values-fr/strings.xml with the same names.
+     Units stay metric; numbers are formatted with the device locale. -->
+<resources>
+    <string name="te_mode_qr_scale">Scale with tag</string>
+    <string name="te_mode_qr_count">Count tags</string>
+    <string name="te_mode_photo_count">Count from photo</string>
+
+    <string name="te_start_scan">Start scan</string>
+    <!-- Ends this sitting at the camera (the iPhone's "Done"); the group itself is never closed. -->
+    <string name="te_end_scan">Done</string>
+    <string name="te_take_photo">Take photo</string>
+    <string name="te_group_spec">Group spec</string>
+    <string name="te_close">Close</string>
+    <string name="te_save">Save</string>
+
+    <string name="te_target_count">Point at the tags on the log ends</string>
+    <string name="te_target_photo">Fit the whole load face in the picture</string>
+    <string name="te_target_no_tag">Point at the tag on the log end</string>
+    <string name="te_target_not_head_on">Hold the phone square to the tag</string>
+    <string name="te_target_ready">Tag found. Hold steady</string>
+    <string name="te_target_used">This tag is already measured</string>
+    <string name="te_scale_readout">Tag scale %1$.3f m across the frame</string>
+
+    <string name="te_no_detector_title">Diameters need the log detector</string>
+    <string name="te_no_detector_body">No detector model is published for Android yet. Tags are read and checked, but no diameter can be measured. Count tags and Count from photo work.</string>
+
+    <string name="te_failure_no_log">No log end in the centre</string>
+    <string name="te_failure_zoom">Log end lost. Hold steady</string>
+    <string name="te_failure_log_too_small">Move closer: the log end must fill the frame</string>
+    <string name="te_failure_log_on_edge">Centre the log end</string>
+    <string name="te_failure_no_tag">No tag on this log end</string>
+    <string name="te_failure_tag_not_head_on">Tag is at an angle. Face it squarely</string>
+    <string name="te_failure_tag_not_in_log">The tag must be on the log end</string>
+
+    <plurals name="te_accepted_count">
+        <item quantity="one">%1$d log saved</item>
+        <item quantity="other">%1$d logs saved</item>
+    </plurals>
+    <plurals name="te_counted_tags">
+        <item quantity="one">%1$d tag counted</item>
+        <item quantity="other">%1$d tags counted</item>
+    </plurals>
+    <plurals name="te_photos_taken">
+        <item quantity="one">%1$d photo</item>
+        <item quantity="other">%1$d photos</item>
+    </plurals>
+    <string name="te_last_diameters">Last log: %1$.0f × %2$.0f cm</string>
+    <string name="te_saved_on_phone">Saved on this phone</string>
+
+    <string name="te_storage_full">Phone storage is full. Nothing was saved. Free some space to continue.</string>
+    <string name="te_storage_low">Phone storage is low</string>
+    <string name="te_write_failed">Could not save: %1$s</string>
+    <string name="te_tag_already_used">This tag was already measured in this scan</string>
+
+    <string name="te_permission_camera_title">Camera needed</string>
+    <string name="te_permission_camera_body">The camera reads the tags on the log ends. Photos stay on this phone until they are uploaded to your account.</string>
+    <string name="te_permission_location_body">Location is recorded with each scan and photo when you allow it. You can scan without it.</string>
+    <string name="te_permission_allow">Allow</string>
+    <string name="te_permission_denied">Camera permission is off. Turn it on in Settings to scan.</string>
+    <string name="te_no_location">No GPS fix</string>
+    <string name="te_location_ok">GPS</string>
+    <string name="te_camera_error">The camera could not start: %1$s</string>
+
+    <string name="te_spec_species">Species</string>
+    <string name="te_spec_length">Length (m)</string>
+    <string name="te_spec_grade">Grade</string>
+    <string name="te_spec_diameter_class">Diameter class</string>
+    <string name="te_spec_read_only">Set by the office. Read only.</string>
+
+    <string name="te_sync_title">Uploads</string>
+    <string name="te_sync_state_captured">Waiting to upload</string>
+    <string name="te_sync_state_syncing">Uploading</string>
+    <string name="te_sync_state_synced">Uploaded</string>
+    <string name="te_sync_state_refined">Uploaded and refined</string>
+    <string name="te_sync_failed">Upload stopped: %1$s</string>
+    <plurals name="te_sync_images">
+        <item quantity="one">%1$d of %2$d photo uploaded</item>
+        <item quantity="other">%1$d of %2$d photos uploaded</item>
+    </plurals>
+    <string name="te_sync_retry">Retry</string>
+    <string name="te_sync_none">Nothing to upload</string>
+    <string name="te_sync_open_scan">Not finished</string>
+</resources>
